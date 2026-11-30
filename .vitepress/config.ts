@@ -335,6 +335,7 @@ export default defineConfig({
             { text: '优分优学', link: '/platforms/youfen' },
             { text: '小乐优阅', link: '/platforms/xiaoleyouyue' },
             { text: '享尚学', link: '/platforms/xiangshangxue' },
+            { text: '小步智堂', link: '/platforms/xbzt' },
           ],
         },
       ],
