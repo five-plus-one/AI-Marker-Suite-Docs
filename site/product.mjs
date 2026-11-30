@@ -58,7 +58,8 @@ export const platformNames = [
   "天喻慧学（含惠州）",
   "优分优学",
   "小乐优阅",
-  "享尚学"
+  "享尚学",
+  "小步智堂"
 ];
 export const platformCount = platformNames.length;
 export const stableRelease = releases.stable;
