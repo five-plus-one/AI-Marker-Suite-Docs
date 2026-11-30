@@ -33,10 +33,13 @@ const platforms=load(await fs.readFile(root+'/platforms/index.html','utf8'));
 const {base}=JSON.parse(await fs.readFile(root+'/release.json','utf8'));
 const guideRoutes=report.filter(page=>page.route.startsWith('/platforms/')&&page.route!=='/platforms/').map(page=>page.route).sort();
 const catalogueRoutes=platforms('.vp-doc table tbody tr a[href]').map((_,el)=>'/'+platforms(el).attr('href').slice(base.length)).get().sort();
+const sidebarRoutes=platforms('.VPSidebar a[href]').map((_,el)=>platforms(el).attr('href')).get()
+ .filter(link=>link.startsWith(base+'platforms/')&&link!==base+'platforms/').map(link=>'/'+link.slice(base.length)).sort();
 assert.deepEqual(catalogueRoutes,guideRoutes,'Every platform guide has exactly one catalogue entry');
+assert.deepEqual(sidebarRoutes,guideRoutes,'Every platform guide has exactly one sidebar entry');
 assert.equal(platforms('.vp-doc table tbody tr').length,guideRoutes.length,'Every catalogue row links to a platform guide');
 assert.equal(new Set(platformNames).size,guideRoutes.length,'Platform summary covers the full catalogue');
 for(const name of platformNames)assert(platforms('.vp-doc').text().includes(name),'Platform documented: '+name);
 const llms=await fs.readFile(root+'/llms.txt','utf8');
 assert(llms.includes(stableRelease.version),'AI discovery uses stable release version');
-for(const slug of ['dongni','xkw','qiguang','zhenxue','jzsmartedu'])assert(llms.includes('/platforms/'+slug),'AI discovery includes '+slug);
+for(const route of guideRoutes)assert(llms.includes(route+')'),'AI discovery includes '+route);
