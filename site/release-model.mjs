@@ -10,6 +10,33 @@ const entries=channel=>Object.entries(channel?.changelog||{}).filter(([,items])=
 const normalized=text=>text.normalize('NFKC').replace(/\s+/g,'');
 const releaseId=(channel,version)=>`release-${channel}-${version.replaceAll('.','-')}`;
 const categories=new Map([['新平台','新增平台'],['新功能','新增功能'],['优化','体验优化'],['修复','问题修复']]);
+// Match preview descriptions that were rewritten or rolled up on the stable channel.
+const promotedPreviewNotes={
+ '1.21.28':[
+  '【新功能】导出诊断包，默认收集最近 2 小时的日志和阅卷记录，可自选时间并随包导出配置摘要',
+  '【修复】百师联盟和悦卷通核对本次答卷的保存请求与回执，确认成功后再继续批改',
+  '【平台适配】支持湖北丽升阅卷，在正评打分板读取答卷、按题目分值给分并核对保存结果',
+  '【新平台】支持百师联盟单题评阅，读取答卷图片，按平台步长给分并核对提交结果',
+  '【新平台】支持悦卷通（www.yuejuantong.com），可按题识别答卷、核对小题分数并使用键盘方式给分',
+  '【修复】韬普教育打分确认与保存换卷期间保持题目信息，支持题目及答卷校验',
+  '【新平台】支持韬普教育云阅卷，按原生给分点读取完整题块、满分与步长，核对保存结果后继续批改',
+ ],
+ '1.21.32.1':[
+  '【新平台】支持爱多分网页版普通单题阅卷，填写后核对原站保存结果与换卷',
+  '【新平台】支持爱多分网页版普通单题阅卷，通过原站打分板填写分数并核对保存结果',
+ ],
+ '1.21.43.7':[
+  '【实验性】按小问识别学生作答并核对得分依据，支持小问分别填分和汇总填分，按方案开启',
+  '【实验性】无人模式可选择复查原卷后重评或直接重试，并设置最多重试次数',
+  '【修复】七天网络按原生满分与配置评分单元核对完整分项，再汇总填写总分',
+  '【修复】七天网络确认当前答卷与分数的原生保存结果后继续批改',
+  '【修复】空白答题卡确认窗口显示当前作答状态',
+  '【修复】兼容平台相对及编码图片地址，连续批改等待明确的新答卷',
+  '【优化】平台初始化使用各自注册入口，保持页面与提交设置一致',
+  '【新功能】可保存无法辨认答卷的原图与评分方案供教师复核，默认关闭',
+  '【修复】Ling模型支持关闭长思考，流式回答按新增内容解析',
+ ],
+};
 function groupItems(records){
  const groups=new Map([...categories.values(), '其他更新'].map(title=>[title,[]]));
  for(const text of records){const match=text.match(/^【([^】]+)】\s*(.*)$/s);groups.get(categories.get(match?.[1])||'其他更新').push({text:match?match[2]:text})}
@@ -20,18 +47,19 @@ export function createReleaseModels(notes,historicalAnchors=[]){
  const stable=notes.stable,preview=notes.preview;
  const previewIsOlder=compareVersions(preview.version,stable.version)<0;
  const stableEntries=entries(stable).filter(([version])=>compareVersions(version,stable.version)<=0);
+ const previewEntries=entries(preview);
  const [current,...past]=stableEntries;
- const stableItems=new Set(stableEntries.flatMap(([,items])=>items).map(normalized));
- const seen=new Set(stableItems),additional=[];
- if(compareVersions(preview.version,stable.version)>=0)for(const [version,items] of entries(preview)){
-  if(compareVersions(version,stable.version)<0||compareVersions(version,preview.version)>0)continue;
+ const seen=new Set(stableEntries.flatMap(([version,items])=>items.concat(promotedPreviewNotes[version]||[])).map(normalized));
+ const additional=[];
+ for(const [version,items] of previewEntries){
+  if(compareVersions(version,preview.version)>0)continue;
   for(const item of items){const key=normalized(item);if(!seen.has(key)){seen.add(key);additional.push(item)}}
  }
  const legacyFor=version=>historicalAnchors.filter(id=>id.startsWith('v'+version.replaceAll('.','-')+'-'));
  return {
   stable:{version:stable.version,versionId:'stable-version',date:stable.releaseDate,badge:'推荐使用',description:'当前稳定版的新增功能、体验优化与问题修复。',groups:groupItems(current?.[1]||[]),anchors:current?[releaseId('stable',current[0]),...legacyFor(current[0])]:[],history:past.map(([version,items])=>({version,date:stable.changelogDates?.[version],items,id:releaseId('stable',version),aliases:legacyFor(version)}))},
   preview:{version:preview.version,versionId:'preview-version',date:preview.releaseDate,badge:previewIsOlder?'预览功能':'提前体验',description:previewIsOlder
-   ? `当前稳定版 v${stable.version} 的版本较新。预览功能与适用范围见对应使用指南，日常使用建议选择稳定版。`
-   : `相对稳定版 v${stable.version} 新增的变化。预览功能仍在持续完善，日常使用建议选择稳定版。`,groups:groupItems(additional),emptyMessage:'预览功能与适用范围请查看对应使用指南。',anchors:entries(preview).map(([version])=>releaseId('preview',version))},
+   ? `当前稳定版 v${stable.version} 的版本较新。这里展示预览渠道独有的变化，日常使用建议选择稳定版。`
+   : `这里展示预览渠道相对稳定版 v${stable.version} 独有的变化。日常使用建议选择稳定版。`,groups:groupItems(additional),emptyMessage:'预览功能与适用范围请查看对应使用指南。',anchors:previewEntries.map(([version])=>releaseId('preview',version))},
  };
 }

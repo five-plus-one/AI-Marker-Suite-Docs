@@ -33,6 +33,7 @@ export const platformNames = [
   "上进教育服务云",
   "南昊AI教学提分",
   "鑫考校园",
+  "启望阅卷",
   "酷鱼网",
   "A佳教育",
   "云阅卷(开州)",
@@ -59,7 +60,10 @@ export const platformNames = [
   "优分优学",
   "小乐优阅",
   "享尚学",
-  "小步智堂"
+  "云痕大数据",
+  "会课阅卷",
+  "小步智堂",
+  "云教智学"
 ];
 export const platformCount = platformNames.length;
 export const stableRelease = releases.stable;
