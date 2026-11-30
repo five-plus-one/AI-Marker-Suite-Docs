@@ -104,7 +104,7 @@ npm run indexnow
 
 SEO 与生成式搜索的内容发现遵循 [Google AI 功能说明](https://developers.google.com/search/docs/appearance/ai-features)、[网址迁移指南](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes)和[重定向说明](https://developers.google.com/search/docs/crawling-indexing/301-redirects)。可抓取正文、规范链接与准确结构化数据是主要依据，llms 文件是辅助入口；搜索收录和 AI 引用由各平台决定。
 
-更新日志使用共享 ReleaseNotes 分类展示当前稳定版与预览版相对稳定版新增的变化；数值版本排序、稳定版基线筛选与内容去重在构建和浏览器刷新时采用同一逻辑。历史稳定版本集中收纳，历史书签打开对应版本；预览版已包含在稳定版的内容自动归入稳定版。
+更新日志展示当前稳定版和预览渠道独有的变化。构建和浏览器刷新使用同一套版本排序和内容去重规则。已转入稳定版的更新记入稳定版历史，预览条目保留到对应内容进入稳定版。历史书签可打开对应版本。
 
 ## 稳定版配套内容同步
 
