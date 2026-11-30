@@ -70,7 +70,9 @@ for(const [channel,id] of [['stable','dynamic-changelog'],['preview','dynamic-ch
 }
 assert.equal(changelog('#dynamic-changelog .fp-release-history-item').length,models.stable.history.length,'Archived stable releases');
 assert.equal(changelog('#dynamic-changelog-preview details').length,0,'Preview delta is directly readable');
-const robots=await fs.readFile(root+'/robots.txt','utf8');assert(robots.includes('User-agent: *\nAllow: /'));assert(robots.includes('Sitemap: '+origin+'/sitemap.xml'));
+const robots=(await fs.readFile(root+'/robots.txt','utf8')).replace(/\r\n/g,'\n');
+assert(robots.includes('User-agent: *\nAllow: /'));
+assert(robots.includes('Sitemap: '+origin+'/sitemap.xml'));
 const result={base,historicalSources:historical.sources,historicalPaths:historical.pages.length,historicalAnchors:historical.pages.reduce((n,page)=>n+page.anchors.length,0),redirects,reachablePages:seo.filter(page=>page.indexable&&reached.has(page.route)).length,releaseNotes:{stable:models.stable.groups.reduce((count,group)=>count+group.items.length,0),stableHistory:models.stable.history.length,previewAdditional:models.preview.groups.reduce((count,group)=>count+group.items.length,0)},internalLinkErrors:issues,discovery:['llms.txt','llms-full.txt','robots.txt','sitemap.xml']};
 await fs.writeFile('site/discovery-report.json',JSON.stringify(result,null,2)+'\n');
 console.log(`Discovery verified: ${result.historicalPaths} historical paths, ${result.historicalAnchors} anchors, ${result.reachablePages} reachable indexable pages; full text and both release channels (${base}).`);
