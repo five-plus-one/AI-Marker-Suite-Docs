@@ -79,6 +79,7 @@ keywords: AI批改助手,阅卷平台,平台入口,使用指南,键盘给分,分
 | [优分优学](/platforms/youfen) | liankao.1000cb.com | 普通单评的键盘给分与保存核对 |
 | [小乐优阅](/platforms/xiaoleyouyue) | yy.eduer.co | 初评题块与多个评分项 |
 | [享尚学](/platforms/xiangshangxue) | xinluolk.fjjxhl.com | 正常单评、双评与多个评分点 |
+| [小步智堂](/platforms/xbzt) | cxbc.xbzt.cn | 任务阅卷、整题给分和同题续批 |
 
 找不到你的平台？请[联系作者](https://r-l.ink/contact)，提供平台名称和阅卷入口。开发者可参考[开发新适配器](/advanced/adapter-dev)。
 
