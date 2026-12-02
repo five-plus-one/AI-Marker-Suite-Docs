@@ -8,7 +8,7 @@ keywords: AI批改助手,入门指南,安装教程,快速上手,常见问题,Tam
 
 # 入门指南
 
-在浏览器内阅卷可安装[浏览器脚本](/guide/installation)。想在 Windows 应用内打开阅卷平台、配置作答区域和给分位置，可使用[桌面版](/guide/desktop)。
+在浏览器内阅卷可安装[浏览器脚本](/guide/installation)。想在应用内试改，可查看 [Windows 桌面版 (alpha版)](/guide/desktop)。
 
 ::: info 移动端用户
 如果你在手机上浏览，可以点击页面左上角的 **☰ 菜单按钮** 展开侧边目录，在各章节之间切换。
@@ -17,7 +17,7 @@ keywords: AI批改助手,入门指南,安装教程,快速上手,常见问题,Tam
 ## 快速导航
 
 1. **[项目介绍](/guide/introduction)** — 了解 AI 批改助手是什么、能做什么
-2. **[浏览器脚本安装](/guide/installation) · [Windows 桌面版](/guide/desktop)** — 选择适合当前设备和阅卷方式的版本
+2. **[浏览器脚本安装](/guide/installation)** — 根据设备完成安装
 3. **[快速上手](/guide/quickstart)** — 连接批改服务、配置方案并完成第一次试改
 4. **[常见问题](/guide/faq)** — 浏览器兼容、手机端、费用等常见问题
 
