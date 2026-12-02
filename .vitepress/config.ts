@@ -1,5 +1,5 @@
 import { defineConfig } from 'vitepress'
-import { productDescription, productFeatures, platformNames, stableRelease } from '../site/product.mjs'
+import { browserScriptDescription, productDescription, productFeatures, platformNames, stableRelease } from '../site/product.mjs'
 import { markerLogo, socialPreview } from '../site/images.mjs'
 
 // BASE_URL 默认为 '/'；内部 CI 同时验证根路径和 '/AI-Marker-Suite-Docs/' 子路径。
@@ -73,7 +73,7 @@ export default defineConfig({
       '@type': 'SoftwareApplication',
       name: 'AI 批改助手',
       alternateName: 'AI-Marker-Suite',
-      description: productDescription,
+      description: browserScriptDescription,
       url: SITE_URL,
       applicationCategory: 'EducationalApplication',
       operatingSystem: '浏览器（Tampermonkey）',
