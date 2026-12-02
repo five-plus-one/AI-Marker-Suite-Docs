@@ -24,7 +24,8 @@ const stableVersion = releases.stable.version
       </p>
 
       <div class="home-hero__actions">
-        <a class="home-hero__button home-hero__button--primary" :href="withBase('/guide/installation')">安装教程</a>
+        <a class="home-hero__button home-hero__button--primary" :href="withBase('/guide/installation')">浏览器脚本安装</a>
+        <a class="home-hero__button" :href="withBase('/guide/desktop')">Windows 桌面版</a>
         <a class="home-hero__button" :href="withBase('/platforms/')">查看支持平台</a>
         <a class="home-hero__button" href="https://github.com/five-plus-one/AI-Marker-Suite">GitHub</a>
       </div>
