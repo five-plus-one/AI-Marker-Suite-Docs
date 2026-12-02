@@ -76,7 +76,7 @@ keywords: AI批改助手,阅卷平台,平台入口,使用指南,键盘给分,分
 | [园丁邦云阅卷](/platforms/yuandingbang) | yuejuan.yuandingbang.cn | 普通单评、得分点核对与键盘给分 |
 | [丽升阅卷](/platforms/leascent) | 湖北阅卷、铜山高二选择考 | 正评中的打分板给分 |
 | [悦卷通](/platforms/yuejuantong) | www.yuejuantong.com | 键盘按题阅卷和分小题评分 |
-| [文通云](/platforms/wentongyun) | www.wtjy.com | 普通单题、单份的一键给分 |
+| [文通云](/platforms/wentongyun) | www.wtjy.com | 按队列或按班级的一键给分与保存核对 |
 | [优分优学](/platforms/youfen) | liankao.1000cb.com | 普通单评的键盘给分与保存核对 |
 | [小乐优阅](/platforms/xiaoleyouyue) | yy.eduer.co | 初评题块与多个评分项 |
 | [享尚学](/platforms/xiangshangxue) | xinluolk.fjjxhl.com | 正常单评、双评与多个评分点 |

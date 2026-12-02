@@ -1,9 +1,12 @@
 {
   "stable": {
     "source": "https://auto-update.aimarking.five-plus-one.com/ota/manifest.json",
-    "version": "1.21.43.7",
-    "releaseDate": "2026-11-30",
+    "version": "1.21.43.8",
+    "releaseDate": "2026-12-02",
     "changelog": {
+      "1.21.43.8": [
+        "【修复】文通云按班级阅卷支持一键给分，可读取当前答卷、核对成绩是否保存并继续批改。"
+      ],
       "1.21.43.7": [
         "【优化】小步智堂在开始批改前提示切换到「按题阅」，方便连续批改同一道题。"
       ],
@@ -576,9 +579,12 @@
   },
   "preview": {
     "source": "https://auto-update.aimarking.five-plus-one.com/ota/preview/manifest.json",
-    "version": "1.21.43.6-preview.1796045206843",
-    "releaseDate": "2026-11-30",
+    "version": "1.21.43.8-preview.1796182808069",
+    "releaseDate": "2026-12-02",
     "changelog": {
+      "1.21.43.8": [
+        "【修复】文通云按班级阅卷支持一键给分，可读取当前答卷、核对成绩是否保存并继续批改。"
+      ],
       "1.21.43.6": [
         "【新平台】支持云教智学正常卷，可读取当前题作答、填写整题分数并核对保存结果。"
       ],
