@@ -1,16 +1,18 @@
 ---
-title: Windows 桌面版安装与使用 — AI 批改助手
-description: 下载 AI 批改助手 Windows x64 桌面版，在应用内登录阅卷平台，配置答卷区域、评分标准与给分位置，试改后确认提交。
-keywords: AI批改助手,Windows桌面版,安装,试改,答卷选区,填分,文通云
+title: Windows 桌面版 (alpha版) 安装与使用 — AI 批改助手
+description: AI 批改助手 Windows 桌面版 (alpha版) 处于早期开发和测试阶段。了解如何在 Windows x64 上安装、配置答卷区域和试改。
+keywords: AI批改助手,Windows桌面版,alpha,安装,试改,答卷选区,填分,文通云
 ---
 
-# Windows 桌面版
+# Windows 桌面版 (alpha版) {#windows-桌面版}
 
-桌面版适用于 Windows x64。在应用内打开阅卷平台，用五加一账号连接批改服务，在右侧核对答卷和建议得分。使用 macOS 或 Android 平板时，可按[浏览器脚本安装指南](/guide/installation)操作。
+**桌面版目前处于早期开发和测试阶段。** 功能和平台兼容性仍在完善。建议先用测试答卷试改，核对作答识别、给分位置和保存结果。日常阅卷可使用[浏览器脚本](/guide/installation)。
+
+桌面版适用于 Windows x64。在应用内打开阅卷平台，用五加一账号连接批改服务，在右侧核对答卷和建议得分。
 
 ## 安装与更新
 
-1. [下载 Windows 安装程序](https://assets.kezhan.five-plus-one.com/desktop/ai-marker/windows-x64/stable/AI-Marker-Setup.exe)，选择安装范围和目录。
+1. [下载 Windows 桌面版 (alpha版)](https://assets.kezhan.five-plus-one.com/desktop/ai-marker/windows-x64/stable/AI-Marker-Setup.exe)，选择安装范围和目录。
 2. 首次安装时，如果安装程序提示需要 Microsoft Edge WebView2，请按提示完成后继续安装。
 3. 打开 AI 批改助手，登录五加一账号。已经安装的用户可在应用设置中检查更新。
 
