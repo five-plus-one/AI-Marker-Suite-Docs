@@ -215,12 +215,13 @@ export default defineConfig({
       { text: '平台', link: '/platforms/', activeMatch: '^/platforms/' },
       { text: '进阶', link: '/advanced/', activeMatch: '^/advanced/' },
       {
-        text: '资源',
+        text: '更多',
         items: [
           { text: '工具', link: '/tools' },
           { text: '更新日志', link: '/changelog' },
           { text: '帮助中心', link: '/support' },
           { text: '服务状态', link: 'https://status.five-plus-one.com/status/aimarking', target: '_blank' },
+          { text: 'Windows 桌面版 (alpha版)', link: '/guide/desktop' },
         ],
       },
       {
@@ -228,7 +229,6 @@ export default defineConfig({
         items: [
           { text: '浏览器脚本稳定版', link: 'https://auto-update.aimarking.five-plus-one.com/ota/ai_marker.user.js' },
           { text: '浏览器脚本预览版', link: 'https://auto-update.aimarking.five-plus-one.com/ota/preview/ai_marker.user.js' },
-          { text: 'Windows 桌面版', link: '/guide/desktop' },
           { text: 'GitHub 源码', link: 'https://github.com/five-plus-one/AI-Marker-Suite' },
         ],
       },
@@ -243,7 +243,7 @@ export default defineConfig({
             { text: '项目介绍', link: '/guide/introduction' },
             { text: '油猴脚本安装', link: '/guide/userscript-install' },
             { text: '安装教程', link: '/guide/installation' },
-            { text: 'Windows 桌面版', link: '/guide/desktop' },
+            { text: 'Windows 桌面版 (alpha版)', link: '/guide/desktop' },
             { text: '快速上手', link: '/guide/quickstart' },
             { text: '常见问题', link: '/guide/faq' },
           ],
