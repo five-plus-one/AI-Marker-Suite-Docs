@@ -68,5 +68,5 @@ export const platformNames = [
 export const platformCount = platformNames.length;
 export const stableRelease = releases.stable;
 export const browserScriptDescription = `AI 批改助手的开源浏览器脚本支持 ${platformCount} 个阅卷平台，可识别手写作答、按评分标准给分、使用双评仲裁并导出评阅历史。`;
-export const productDescription = `通过浏览器脚本或 Windows 桌面版使用 AI 批改助手。查看 ${platformCount} 个阅卷平台的使用指南，了解手写识别、按标准评分、双评仲裁和评阅历史导出。`;
+export const productDescription = browserScriptDescription;
 export const productFeatures = ['手写答案识别与按标准评分', '普通、试改和无人值守批改', '双评仲裁与自定义给分步长', '参考图片与学生答卷分别识别', '精简输出（实验性）', '评阅历史与 HTML、CSV、JSON、材料包 ZIP 导出', '方案管理与配置备份'];
