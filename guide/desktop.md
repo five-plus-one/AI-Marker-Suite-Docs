@@ -1,12 +1,19 @@
 ---
 title: Windows 桌面版 (alpha版) 安装与使用 — AI 批改助手
-description: AI 批改助手 Windows 桌面版 (alpha版) 处于早期开发和测试阶段。了解如何在 Windows x64 上安装、配置答卷区域和试改。
+description: AI 批改助手 Windows 桌面版 (alpha版) 是试验性版本，仍处于早期开发和测试阶段，可能存在较多问题。
 keywords: AI批改助手,Windows桌面版,alpha,安装,试改,答卷选区,填分
+sidebar: false
+aside: false
+prev: false
+next: false
+search: false
 ---
 
 # Windows 桌面版 (alpha版) {#windows-桌面版}
 
-**桌面版目前处于早期开发和测试阶段。** 功能和平台兼容性仍在完善。建议先用测试答卷试改，核对作答识别、给分位置和保存结果。日常阅卷可使用[浏览器脚本](/guide/installation)。
+::: warning 试验性版本
+这是仍处于早期开发和测试阶段的试验性版本，可能存在较多问题。请先用测试答卷试改，核对作答识别、给分位置和保存结果。
+:::
 
 桌面版适用于 Windows x64。在应用内打开阅卷平台，用五加一账号连接批改服务，在右侧核对答卷和建议得分。
 

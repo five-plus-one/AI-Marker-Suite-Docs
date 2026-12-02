@@ -209,7 +209,7 @@ export default defineConfig({
     siteTitle: 'AI 批改助手',
 
     nav: [
-      { text: '快速上手', link: '/guide/', activeMatch: '^/guide/' },
+      { text: '快速上手', link: '/guide/', activeMatch: '^/guide/(?!desktop(?:[/.?#]|$))' },
       { text: '配置', link: '/config/', activeMatch: '^/config/' },
       { text: '批改模式', link: '/modes/', activeMatch: '^/modes/' },
       { text: '平台', link: '/platforms/', activeMatch: '^/platforms/' },
@@ -243,7 +243,6 @@ export default defineConfig({
             { text: '项目介绍', link: '/guide/introduction' },
             { text: '油猴脚本安装', link: '/guide/userscript-install' },
             { text: '安装教程', link: '/guide/installation' },
-            { text: 'Windows 桌面版 (alpha版)', link: '/guide/desktop' },
             { text: '快速上手', link: '/guide/quickstart' },
             { text: '常见问题', link: '/guide/faq' },
           ],

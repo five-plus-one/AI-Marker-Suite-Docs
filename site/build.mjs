@@ -13,8 +13,9 @@ const seo=[],search=[];
 for(const file of await walk(out)){
  const rel=path.relative(out,file).replaceAll('\\','/'),route=rel==='index.html'?'/':rel.endsWith('/index.html')?'/'+rel.slice(0,-10):'/'+rel.slice(0,-5);
  const $=load(await fs.readFile(file,'utf8')),article=$('.vp-doc').first(),title=article.find('h1').first().text().replace(/[\u200b-\u200d]/g,'').trim()||$('head > title').text().split('|')[0].trim();
- seo.push(applyPageSeo($,{route,title,article,groups,base}));
- if(!['/404','/README','/feedback/thankyou','/'].includes(route)){
+ const page=applyPageSeo($,{route,title,article,groups,base});
+ seo.push(page);
+ if(page.indexable&&route!=='/'){
   const group=groups.find(g=>g.links.some(l=>l.href===base+route.slice(1)))?.label||'文档';
   let heading='',anchor='',parts=[];
   const flush=()=>{const text=parts.join(' ').replace(/\s+/g,' ').trim();if(text||heading)search.push({url:base+route.slice(1)+(anchor?'#'+encodeURIComponent(anchor):''),title,heading,group,text});parts=[]};

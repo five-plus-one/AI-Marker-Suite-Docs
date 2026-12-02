@@ -6,8 +6,6 @@ keywords: AI批改助手,安装教程,Tampermonkey,篡改猴,油猴脚本,Edge�
 
 # 安装教程
 
-本页介绍浏览器脚本的安装。要在应用内试改，请查看 [Windows 桌面版 (alpha版)](/guide/desktop)。
-
 ## 准备工作
 
 AI 批改助手通过 Tampermonkey（篡改猴）在浏览器中运行。正式阅卷建议使用电脑或平板。使用 Android 平板时，可直接查看[平板 Edge 安装步骤](#平板-edge-安装)。
