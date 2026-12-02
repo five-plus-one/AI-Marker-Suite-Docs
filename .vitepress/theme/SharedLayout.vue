@@ -3,8 +3,11 @@ import DefaultTheme from 'vitepress/theme'
 import {useData,useRoute,withBase} from 'vitepress'
 import {computed,ref,onMounted,onUnmounted,watch,nextTick} from 'vue'
 import {mountSharedSearch,mountReadingActions} from '../../site/reading-islands.jsx'
-const {theme,page}=useData(),route=useRoute(),searchHost=ref(),actionsHost=ref()
-const section=computed(()=>Object.entries(theme.value.sidebar||{}).find(([prefix])=>route.path.startsWith(withBase(prefix))))
+const {theme,page,frontmatter}=useData(),route=useRoute(),searchHost=ref(),actionsHost=ref()
+const section=computed(()=>{
+  if(frontmatter.value.sidebar===false)return undefined
+  return Object.entries(theme.value.sidebar||{}).find(([prefix])=>route.path.startsWith(withBase(prefix)))
+})
 const sectionNames={'/guide/':'开始使用','/config/':'配置指南','/modes/':'批改模式','/platforms/':'阅卷平台','/advanced/':'进阶使用'}
 const descriptions={'/guide/':'从安装到第一次批改，按步骤开始。','/config/':'配置接口与评分标准，找到适合你的工作方式。','/modes/':'按批改场景选择确认、自动或双评流程。','/platforms/':'找到你使用的阅卷平台。','/advanced/':'回看批改记录，探索更多用法。'}
 const sectionName=computed(()=>sectionNames[section.value?.[0]]||'文档')

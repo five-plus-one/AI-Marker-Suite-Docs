@@ -2,7 +2,7 @@ import {browserScriptDescription,productDescription,productFeatures,stableReleas
 import {socialPreview} from './images.mjs';
 const origin='https://aimarking.five-plus-one.com';
 export function applyPageSeo($,{route,title,article,groups,base}){
- const canonical=origin+route,home=route==='/',excluded=route==='/404'||route==='/feedback/thankyou'||route==='/README';
+ const canonical=origin+route,home=route==='/',excluded=['/404','/feedback/thankyou','/README','/guide/desktop'].includes(route);
  const clean=text=>text.replace(/[\u200b-\u200d]/g,'').replace(/\s+/g,' ').trim();
  const original=$('head > title').text();
  const pageTitle=home?'AI 批改助手 — 让 AI 替你改卷':route==='/404'?'页面未找到 | AI 批改助手':original.replace(/\s*(?:—|\||-)\s*AI 批改助手/g,'').trim()+' | AI 批改助手';
