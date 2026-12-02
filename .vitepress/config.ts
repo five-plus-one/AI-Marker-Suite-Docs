@@ -226,8 +226,9 @@ export default defineConfig({
       {
         text: '下载', // 固定短文案：长版本号会把导航栏撑宽，导致页面横向溢出
         items: [
-          { text: '安装稳定版（推荐）', link: 'https://auto-update.aimarking.five-plus-one.com/ota/ai_marker.user.js' },
-          { text: '安装预览版（尝鲜）', link: 'https://auto-update.aimarking.five-plus-one.com/ota/preview/ai_marker.user.js' },
+          { text: '浏览器脚本稳定版', link: 'https://auto-update.aimarking.five-plus-one.com/ota/ai_marker.user.js' },
+          { text: '浏览器脚本预览版', link: 'https://auto-update.aimarking.five-plus-one.com/ota/preview/ai_marker.user.js' },
+          { text: 'Windows 桌面版', link: '/guide/desktop' },
           { text: 'GitHub 源码', link: 'https://github.com/five-plus-one/AI-Marker-Suite' },
         ],
       },
@@ -242,6 +243,7 @@ export default defineConfig({
             { text: '项目介绍', link: '/guide/introduction' },
             { text: '油猴脚本安装', link: '/guide/userscript-install' },
             { text: '安装教程', link: '/guide/installation' },
+            { text: 'Windows 桌面版', link: '/guide/desktop' },
             { text: '快速上手', link: '/guide/quickstart' },
             { text: '常见问题', link: '/guide/faq' },
           ],

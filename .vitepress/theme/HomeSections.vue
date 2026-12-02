@@ -26,9 +26,9 @@
         <div>
           <p class="home-kicker">Modes</p>
           <span id="三种模式-按需选择" class="fp-anchor-alias" aria-hidden="true"></span>
-          <h2 id="四种模式-按需选择">四种模式，按需选择</h2>
+          <h2 id="四种模式-按需选择">选择批改方式</h2>
         </div>
-        <p>从首次试改到夜间批量挂机，再到高精度双评仲裁，按照风险和效率切换工作方式。</p>
+        <p>按需要选择普通、试改或无人值守。需要复核评分时，可在所选模式中使用双评工作流。</p>
       </div>
 
       <div class="fp-product-cards" data-columns="2">
@@ -126,7 +126,7 @@ const modes = [
     href: '/modes/normal',
     name: '普通模式',
     description: '适合日常少量批改。提交前保留确认机会，方便随时暂停或取消。',
-    points: ['5 秒倒计时提交', '弹窗提示错误', '支持分数纠错'],
+    points: ['默认 5 秒倒计时', '提交前可暂停', '支持分数纠错'],
   },
   {
     index: '02',
@@ -139,15 +139,15 @@ const modes = [
     index: '03',
     href: '/modes/unattended',
     name: '无人值守模式',
-    description: '适合大批量试卷和夜间挂机。流程稳定后，用它把重复动作交给脚本。',
-    points: ['1 秒自动提交', '瞬态错误自动退避重试', '适合批量处理'],
+    description: '样卷试改通过后，可按设置连续批改。需要核对时按助手提示处理。',
+    points: ['默认 1 秒倒计时', '可设置批阅份数', '可保存待复核答卷'],
   },
   {
     index: '04',
     href: '/modes/dual',
-    name: '双评模式',
-    description: '适合高精度要求的场景。两个模型独立评分，分差超阈值自动触发第三模型仲裁。',
-    points: ['双模型独立评分', '超阈值自动仲裁', '结果更可靠'],
+    name: '双评工作流',
+    description: '两个模型独立评分，分差超出设定阈值时进行仲裁。可和所选提交模式配合使用。',
+    points: ['双模型独立评分', '可设分差阈值', '超阈值自动仲裁'],
   },
 ]
 </script>
