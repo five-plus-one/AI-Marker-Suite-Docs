@@ -63,7 +63,8 @@ export const platformNames = [
   "云痕大数据",
   "会课阅卷",
   "小步智堂",
-  "云教智学"
+  "云教智学",
+  "达美嘉"
 ];
 export const platformCount = platformNames.length;
 export const stableRelease = releases.stable;

@@ -84,6 +84,7 @@ keywords: AI批改助手,阅卷平台,平台入口,使用指南,键盘给分,分
 | [会课阅卷](/platforms/willclass) | t.willclass.com | 待阅答卷的分小题给分与保存核对 |
 | [小步智堂](/platforms/xbzt) | cxbc.xbzt.cn | 任务阅卷、整题给分和同题续批 |
 | [云教智学](/platforms/yjzhixue) | www.yjzhixue.com | 正常卷整题给分与同题续批 |
+| [达美嘉](/platforms/dameijia) | 步学集团阅卷入口 | 普通单题给分与同题续批 |
 
 找不到你的平台？请[联系作者](https://r-l.ink/contact)，提供平台名称和阅卷入口。开发者可参考[开发新适配器](/advanced/adapter-dev)。
 
