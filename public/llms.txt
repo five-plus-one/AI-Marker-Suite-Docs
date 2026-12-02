@@ -9,7 +9,6 @@
 - 许可证：GPL-3.0
 - 最新稳定版与更新说明：https://aimarking.five-plus-one.com/changelog
 - 可在电脑浏览器或支持扩展的 Android 平板 Edge 中安装 Tampermonkey。手机满足扩展和网页阅卷条件时可尝试，正式阅卷优先用电脑或平板。
-- Windows 桌面版在应用内打开阅卷平台，支持试改、答卷选区和确认给分。安装与使用：https://aimarking.five-plus-one.com/guide/desktop
 - 脚本免费开源，AI 服务可能收费。所选服务必须能处理图片输入。
 - 教师制定评分标准并审核关键结果；首次使用建议试改。不同平台支持的任务范围以对应指南为准。
 
