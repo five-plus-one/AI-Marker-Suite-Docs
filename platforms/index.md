@@ -46,6 +46,7 @@ keywords: AI批改助手,阅卷平台,平台入口,使用指南,键盘给分,分
 | [AMEQP网上评卷](/platforms/ameqp) | 内网 IP 部署 | 单题或多评分项批改与提交核对 |
 | [海云智评](/platforms/haiyun) | zp.kaow.cn | 多页答题卡、分小题评分与提交确认 |
 | [考网](/platforms/kaow) | www.kaow.cn | 普通正评、键盘敲分与整题给分 |
+| [铭牍阅卷](/platforms/txdat) | www.txdat.net | 正常卷、键盘给分与同题续批 |
 | [鑫考(内网)](/platforms/xinkao-2) | 内网裸 IP /biluo/display.jsp | 内网阅卷、分小题评分与键盘确认提交 |
 | [九五优评](/platforms/jiuwuyouping) | timesphoenix.com | 分给分点评分与提交确认 |
 | [韬普教育云阅卷](/platforms/taowei) | yj.taoweiedu.com | 单题键盘给分、完整题块与给分点核对 |
