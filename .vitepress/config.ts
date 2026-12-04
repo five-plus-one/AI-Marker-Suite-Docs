@@ -312,6 +312,7 @@ export default defineConfig({
             { text: 'C30教育云', link: '/platforms/c30' },
             { text: 'AMEQP网上评卷', link: '/platforms/ameqp' },
             { text: '海云智评', link: '/platforms/haiyun' },
+            { text: '铭牍阅卷', link: '/platforms/txdat' },
             { text: '鑫考(内网)', link: '/platforms/xinkao-2' },
             { text: '九五优评', link: '/platforms/jiuwuyouping' },
             { text: '韬普教育云阅卷', link: '/platforms/taowei' },
