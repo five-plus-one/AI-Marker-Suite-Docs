@@ -46,6 +46,7 @@ keywords: AI批改助手,阅卷平台,平台入口,使用指南,键盘给分,分
 | [AMEQP网上评卷](/platforms/ameqp) | 内网 IP 部署 | 单题或多评分项批改与提交核对 |
 | [海云智评](/platforms/haiyun) | zp.kaow.cn | 多页答题卡、分小题评分与提交确认 |
 | [考网](/platforms/kaow) | www.kaow.cn | 普通正评、键盘敲分与整题给分 |
+| [铭牍阅卷](/platforms/txdat) | www.txdat.net | 正常卷、键盘给分与同题续批 |
 | [鑫考(内网)](/platforms/xinkao-2) | 内网裸 IP /biluo/display.jsp | 内网阅卷、分小题评分与键盘确认提交 |
 | [九五优评](/platforms/jiuwuyouping) | timesphoenix.com | 分给分点评分与提交确认 |
 | [韬普教育云阅卷](/platforms/taowei) | yj.taoweiedu.com | 单题键盘给分、完整题块与给分点核对 |
@@ -63,7 +64,7 @@ keywords: AI批改助手,阅卷平台,平台入口,使用指南,键盘给分,分
 | [睿芽考试服务云](/platforms/ruiya) | ruiya.onlyets.com | 题块识别与多小题键盘给分 |
 | [恒佳考试服务云](/platforms/yuejuan51) | x.yuejuan51.com | 学校阅卷入口与多小题键盘给分 |
 | [云阅卷(华翰云)](/platforms/huahanyun) | yj.lcedu.net.cn / yuejuan.wzedu.cn | 单题与温州绑定批阅、填分与保存核对 |
-| [懂你系统](/platforms/dongni) | dongni100.com | 按题批改与试改核对 |
+| [懂你系统](/platforms/dongni) | dongni100.com | 单份按题阅卷，支持评分板和键盘打分 |
 | [学科网 e卷通](/platforms/xkw) | yuejuan.xkw.com | 按题批改与多小题给分 |
 | [学科网云阅卷](/platforms/xkw-cloud) | xycp.xkw.com | 普通阅卷、题块总分与保存核对 |
 | [爱多分](/platforms/eiduo) | eiduo.com | 普通单题阅卷、打分板给分与保存核对 |

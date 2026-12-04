@@ -27,6 +27,7 @@ export const platformNames = [
   "AMEQP网上评卷",
   "海云智评",
   "考网",
+  "铭牍阅卷",
   "鑫考(内网)",
   "九五优评",
   "百师联盟",
