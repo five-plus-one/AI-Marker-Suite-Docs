@@ -27,7 +27,7 @@ keywords: AI批改助手,阅卷平台,平台入口,使用指南,键盘给分,分
 | [五岳阅卷](/platforms/wuyue) | wylkyj.com | 答题卡识别与分小题评分 |
 | [阅小二](/platforms/haoyuejuan) | haoyuejuan.com | 答题卡识别、分小题评分与回评状态核对 |
 | [华翰云](/platforms/hanhan) | yunyuejuan.net | 答题卡识别、填分与提交 |
-| [光大阅卷](/platforms/guangda) | pj.yixx.cn | 给分点选择与分小题评分 |
+| [光大阅卷](/platforms/guangda) | pj.yixx.cn | 单份阅卷、给分点与分步评分 |
 | [云阅卷](/platforms/yunyuejuan) | 内网部署 | 内网阅卷与分小题评分 |
 | [新教育](/platforms/xinjiaoyu) | xinjiaoyu.com | 考试阅卷与作业批改 |
 | [润建学情](/platforms/runjian) | aisusheng.runjian.com | 答题卡识别、点击给分与多题块批改 |
