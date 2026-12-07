@@ -314,6 +314,7 @@ export default defineConfig({
             { text: '海云智评', link: '/platforms/haiyun' },
             { text: '考网', link: '/platforms/kaow' },
             { text: '铭牍阅卷', link: '/platforms/txdat' },
+            { text: '博乐学云阅卷系统', link: '/platforms/bolexue' },
             { text: '鑫考(内网)', link: '/platforms/xinkao-2' },
             { text: '九五优评', link: '/platforms/jiuwuyouping' },
             { text: '韬普教育云阅卷', link: '/platforms/taowei' },
