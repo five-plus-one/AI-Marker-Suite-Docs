@@ -330,6 +330,7 @@ export default defineConfig({
             { text: '精斗云(大数据精准教学)', link: '/platforms/jingdouyun' },
             { text: '小帆智能阅卷', link: '/platforms/xfkj' },
             { text: '睿芽考试服务云', link: '/platforms/ruiya' },
+            { text: '辽宁名校联盟阅卷服务平台', link: '/platforms/mxlm' },
             { text: '恒佳考试服务云', link: '/platforms/yuejuan51' },
             { text: '云阅卷(华翰云)', link: '/platforms/huahanyun' },
             { text: '悦卷通', link: '/platforms/yuejuantong' },
