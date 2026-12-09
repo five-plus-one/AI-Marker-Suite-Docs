@@ -63,6 +63,7 @@ keywords: AI批改助手,阅卷平台,平台入口,使用指南,键盘给分,分
 | [精斗云(大数据精准教学)](/platforms/jingdouyun) | exam.wxy100.com | 分数填写与平台自动提交设置 |
 | [小帆智能阅卷](/platforms/xfkj) | xfkj.cc（租户子域） | 多页答题卡与分小题评分 |
 | [睿芽考试服务云](/platforms/ruiya) | ruiya.onlyets.com | 题块识别与多小题键盘给分 |
+| [辽宁名校联盟阅卷服务平台](/platforms/mxlm) | mxlm.onlyets.com | 普通键盘阅卷、给分档位与同题续批 |
 | [恒佳考试服务云](/platforms/yuejuan51) | x.yuejuan51.com | 学校阅卷入口与多小题键盘给分 |
 | [云阅卷(华翰云)](/platforms/huahanyun) | yj.lcedu.net.cn / yuejuan.wzedu.cn | 单题与温州绑定批阅、填分与保存核对 |
 | [懂你系统](/platforms/dongni) | dongni100.com | 单份按题阅卷，支持评分板和键盘打分 |

@@ -36,6 +36,9 @@ const promotedPreviewNotes={
   '【新功能】可保存无法辨认答卷的原图与评分方案供教师复核，默认关闭',
   '【修复】Ling模型支持关闭长思考，流式回答按新增内容解析',
  ],
+ '1.21.44.0':[
+  '【新平台】支持辽宁名校联盟阅卷，可读取当前题答卷，按原站给分档位填分并提交。',
+ ],
 };
 function groupItems(records){
  const groups=new Map([...categories.values(), '其他更新'].map(title=>[title,[]]));

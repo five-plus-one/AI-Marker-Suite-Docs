@@ -47,3 +47,15 @@ test('rewritten notes are removed after the represented stable release',()=>{
  const earlier={version:'1.21.29',changelog:{'1.21.29':['【新平台】支持学科网云阅卷']}};
  assert.equal(items(createReleaseModels({stable:earlier,preview}).preview).length,2);
 });
+
+test('OnlyETS launch appears in stable while preview keeps its distinct updates',()=>{
+ const preview={version:'1.21.43.30-preview.1',changelog:{
+  '1.21.43.30':['【新平台】支持辽宁名校联盟阅卷，可读取当前题答卷，按原站给分档位填分并提交。'],
+  '1.21.43.29':['【修复】保留独立的预览更新'],
+ }};
+ const launchNote='支持辽宁名校联盟阅卷服务平台，可按原站评分档位填分，确认保存后继续批阅同题答卷。';
+ const stable={version:'1.21.44.0',changelog:{'1.21.44.0':['【新平台】'+launchNote]}};
+ const models=createReleaseModels({stable,preview});
+ assert.deepEqual(items(models.stable),[launchNote]);
+ assert.deepEqual(items(models.preview),['保留独立的预览更新']);
+});
