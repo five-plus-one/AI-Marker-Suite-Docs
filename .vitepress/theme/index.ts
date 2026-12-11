@@ -2,10 +2,10 @@ import DefaultTheme from 'vitepress/theme'
 import './custom.css'
 import '@fiveplusone/ui/vitepress.css'
 import {mountDocumentationEnhancements,synchronizeDocumentationSeo} from '../../site/enhancements.jsx'
-import { updateNavVersion, initChangelogPage, revealChangelogAnchor } from './fetchManifest'
+import { releaseNotes, updateReleaseSeo } from './liveReleases'
 import type { Theme } from 'vitepress'
 import { withBase } from 'vitepress'
-import { h,nextTick } from 'vue'
+import { h,nextTick,watch } from 'vue'
 import {createDocumentationMotion} from '@fiveplusone/ui/app-surfaces'
 import HomeHero from './HomeHero.vue'
 import HomeSections from './HomeSections.vue'
@@ -55,6 +55,7 @@ export default {
 
     // 仅在客户端执行
     if (typeof window === 'undefined') return
+    watch(() => releaseNotes.value.stable, updateReleaseSeo)
 
     // 页面加载完成后执行
     const init = () => {
@@ -62,25 +63,18 @@ export default {
       clientInitDone = true
 
       mountDocumentationEnhancements()
-      synchronizeDocumentationSeo()
+      synchronizeDocumentationSeo().then(updateReleaseSeo)
       initNavScrollState()
       const motion=createDocumentationMotion()
       motion.reveal()
       router.onBeforePageLoad=()=>{motion.begin()}
 
-      // 初始执行
-      updateNavVersion()
-      initChangelogPage()
-      window.addEventListener('hashchange', revealChangelogAnchor)
-
       // 监听路由变化
-      router.onAfterRouteChanged = async (to) => {
+      router.onAfterRouteChanged = async () => {
         await nextTick()
         motion.complete()
         setTimeout(() => {
-          synchronizeDocumentationSeo()
-          updateNavVersion()
-          initChangelogPage()
+          synchronizeDocumentationSeo().then(updateReleaseSeo)
         }, 300)
       }
     }
