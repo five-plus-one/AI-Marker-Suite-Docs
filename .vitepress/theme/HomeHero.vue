@@ -1,7 +1,9 @@
 <script setup>
 import { withBase } from 'vitepress'
-import releases from '../../site/release-notes.json'
-const stableVersion = releases.stable.version
+import {onMounted} from 'vue'
+import {refreshReleases, releaseNotes} from './liveReleases'
+
+onMounted(refreshReleases)
 </script>
 
 <template>
@@ -31,7 +33,7 @@ const stableVersion = releases.stable.version
     </div>
 
     <div class="home-hero__meta" aria-label="核心能力">
-      <span>稳定版 {{ stableVersion }}</span>
+      <span>稳定版 {{ releaseNotes.stable.version }}</span>
       <span>双评仲裁</span>
       <span>批改历史</span>
       <span>开源免费</span>
