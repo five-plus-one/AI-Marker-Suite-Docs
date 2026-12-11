@@ -347,6 +347,8 @@ export default defineConfig({
             { text: '小步智堂', link: '/platforms/xbzt' },
             { text: '云教智学', link: '/platforms/yjzhixue' },
             { text: '达美嘉', link: '/platforms/dameijia' },
+            { text: 'Fuulea 阅卷', link: '/platforms/fuulea' },
+            { text: '从一教育', link: '/platforms/congyi' },
           ],
         },
       ],

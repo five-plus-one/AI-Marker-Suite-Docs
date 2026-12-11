@@ -68,7 +68,9 @@ export const platformNames = [
   "会课阅卷",
   "小步智堂",
   "云教智学",
-  "达美嘉"
+  "达美嘉",
+  "Fuulea 阅卷",
+  "从一教育"
 ];
 export const platformCount = platformNames.length;
 export const stableRelease = releases.stable;
