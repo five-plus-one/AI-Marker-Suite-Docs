@@ -62,11 +62,16 @@ for(const page of seo.filter(p=>p.indexable)){
 }
 const changelog=await documentFor('/changelog'),notes=JSON.parse(await fs.readFile('site/release-notes.json','utf8'));
 const models=createReleaseModels(notes);
+assert.equal(release.version,models.stable.version,'Stable version in release.json');
+assert.equal(release.previewVersion,models.preview.version,'Preview version in release.json');
+const home=await documentFor('/');
+assert(home('.home-hero__meta').text().includes(models.stable.version),'Stable version on homepage');
 for(const [channel,id] of [['stable','dynamic-changelog'],['preview','dynamic-changelog-preview']]){
  const expected=models[channel].groups.flatMap(group=>group.items.map(item=>item.text));
  const actual=changelog('#'+id+' .fp-release-group li').map((_,element)=>changelog(element).text()).get();
  assert.deepEqual(actual,expected,'Categorized release notes: '+channel);
  assert.equal(changelog('#'+id+' .fp-release-notes').length,1,'Channel panel: '+channel);
+ assert.equal(changelog('#'+models[channel].versionId).text(),'v'+models[channel].version,'Channel version: '+channel);
 }
 assert.equal(changelog('#dynamic-changelog .fp-release-history-item').length,models.stable.history.length,'Archived stable releases');
 assert.equal(changelog('#dynamic-changelog-preview details').length,0,'Preview delta is directly readable');
