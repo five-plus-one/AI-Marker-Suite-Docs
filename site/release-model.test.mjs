@@ -59,3 +59,24 @@ test('OnlyETS launch appears in stable while preview keeps its distinct updates'
  assert.deepEqual(items(models.stable),[launchNote]);
  assert.deepEqual(items(models.preview),['保留独立的预览更新']);
 });
+
+test('Fuulea and Congyi notes follow their stable release',()=>{
+ const fuulea='【新平台】支持 Fuulea 阅卷，可读取当前题答卷、试改并确认评分。';
+ const preview={version:'1.21.43.47-preview.1',changelog:{
+  '1.21.43.47':['【优化】保留独立的预览更新。'],
+  '1.21.43.46':['【新功能】从一教育多人模式支持同屏读取多份答卷、试改、逐份确认提交和继续批阅。'],
+  '1.21.43.44':['【新平台】支持从一教育单份阅卷，可读取当前答卷和给分项、试改并确认提交。'],
+  '1.21.43.39':['【修复】Fuulea 批改时自动关闭原站自动提交，换卷后继续识别当前题目，并提示原站拒绝保存。'],
+  '1.21.43.37':[fuulea],
+ }};
+ const stable={version:'1.21.46.0',changelog:{'1.21.46':[
+  '【新平台】支持从一教育单份与多人阅卷，可读取答卷和给分项，试改后逐份确认提交并继续批阅。',
+  fuulea,
+  '【修复】Fuulea 批改时关闭原站自动提交，换卷后继续识别当前题目，并提示保存失败。',
+ ]}};
+ const before={version:'1.21.45.2',changelog:{'1.21.45.2':['【修复】阅卷极速版提高回答额度。']}};
+ assert.equal(items(createReleaseModels({stable:before,preview}).preview).length,5);
+ const models=createReleaseModels({stable,preview});
+ assert.equal(items(models.stable).length,3);
+ assert.deepEqual(items(models.preview),['保留独立的预览更新。']);
+});
