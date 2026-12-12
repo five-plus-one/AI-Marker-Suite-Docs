@@ -38,6 +38,13 @@ const statisticsLink=home(moreGroup).find('a[href="https://statics.aimarking.fiv
 assert.equal(statisticsLink.text().trim(),'实时统计');
 assert.equal(statisticsLink.attr('target'),'_blank');
 assert(statisticsLink.attr('rel')?.split(/\s+/).includes('noopener'));
+const totals=home('.home-hero .home-statistics');
+assert.equal(totals.length,1);
+assert.deepEqual(totals.find('dt').toArray().map(item=>home(item).text().trim()),['累计批改','为教师节省','在线会话']);
+assert.equal(totals.find('.fp-portal-value').length,3);
+assert.equal(totals.find('a').attr('href'),statisticsLink.attr('href'));
+assert.equal(totals.find('a').attr('target'),'_blank');
+assert(totals.find('a').attr('rel')?.split(/\s+/).includes('noopener'));
 assert(navigationGroups.some(group=>home(group).find('button').first().text().trim()==='下载'),'Navigation group: 下载');
 assert(home('a[href*="ota/ai_marker.user.js"]').length);
 assert(home('a[href*="ota/preview/ai_marker.user.js"]').length);

@@ -1,5 +1,6 @@
 <script setup>
 import { withBase } from 'vitepress'
+import HomeStatistics from './HomeStatistics.vue'
 import {onMounted} from 'vue'
 import {refreshReleases, releaseNotes} from './liveReleases'
 
@@ -30,6 +31,7 @@ onMounted(refreshReleases)
         <a class="home-hero__button" :href="withBase('/platforms/')">查看支持平台</a>
         <a class="home-hero__button" href="https://github.com/five-plus-one/AI-Marker-Suite">GitHub</a>
       </div>
+      <HomeStatistics />
     </div>
 
     <div class="home-hero__meta" aria-label="核心能力">
