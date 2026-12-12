@@ -4,8 +4,8 @@ import '@fiveplusone/ui/vitepress.css'
 import {mountDocumentationEnhancements,synchronizeDocumentationSeo} from '../../site/enhancements.jsx'
 import { releaseNotes, updateReleaseSeo } from './liveReleases'
 import type { Theme } from 'vitepress'
-import { withBase } from 'vitepress'
-import { h,nextTick,watch } from 'vue'
+import { useRouter, withBase } from 'vitepress'
+import { h, nextTick, onMounted, watch } from 'vue'
 import {createDocumentationMotion} from '@fiveplusone/ui/app-surfaces'
 import HomeHero from './HomeHero.vue'
 import HomeSections from './HomeSections.vue'
@@ -47,14 +47,15 @@ const Card = {
 export default {
   extends: DefaultTheme,
   Layout: SharedLayout,
-  enhanceApp({ app, router }) {
+  enhanceApp({ app }) {
     app.component('CardGrid', CardGrid)
     app.component('Card', Card)
     app.component('HomeHero', HomeHero)
     app.component('HomeSections', HomeSections)
-
-    // 仅在客户端执行
+  },
+  setup() {
     if (typeof window === 'undefined') return
+    const router = useRouter()
     watch(() => releaseNotes.value.stable, updateReleaseSeo)
 
     // 页面加载完成后执行
@@ -91,11 +92,6 @@ export default {
       window.addEventListener('scroll', update, { passive: true })
     }
 
-    // 等待 DOM 加载完成
-    if (document.readyState === 'complete') {
-      setTimeout(init, 100)
-    } else {
-      window.addEventListener('load', () => setTimeout(init, 100))
-    }
+    onMounted(init)
   }
 } satisfies Theme
