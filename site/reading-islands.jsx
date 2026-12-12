@@ -11,7 +11,7 @@ function SharedSearch(){
  useEffect(()=>{if(initialQuery)show()},[]);
  useEffect(()=>{document.documentElement.classList.add('fp-search-ready');const key=e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();e.stopImmediatePropagation();show()}};window.addEventListener('keydown',key,true);return()=>{document.documentElement.classList.remove('fp-search-ready');window.removeEventListener('keydown',key,true)}},[entries]);
  const close=()=>{setOpen(false);trigger.current?.focus()};
- return <><button ref={trigger} className="fp-docs-search-trigger" onClick={show} aria-label="搜索文档" data-fp-tooltip="搜索文档 · Ctrl/⌘ K"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><span>搜索文档</span><kbd>Ctrl K</kbd></button><DocumentationSearch open={open} onClose={close} entries={entries||[]} loading={!entries&&!error} error={error} onRetry={load} initialQuery={initialQuery}/></>;
+ return <><button ref={trigger} className="fp-docs-search-trigger" onClick={show} aria-label="搜索文档 Ctrl K" aria-keyshortcuts="Control+k Meta+k" data-fp-tooltip="搜索文档 · Ctrl/⌘ K"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><span>搜索文档</span><kbd>Ctrl K</kbd></button><DocumentationSearch open={open} onClose={close} entries={entries||[]} loading={!entries&&!error} error={error} onRetry={load} initialQuery={initialQuery}/></>;
 }
 function ReadingActions(){
  const [state,setState]=useState(''),[minutes,setMinutes]=useState(1);
