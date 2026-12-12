@@ -532,6 +532,9 @@ html {
 }
 
 .home-hero {
+  --fp-primary-ink: var(--fp-info);
+  --fp-action: var(--fp-info);
+  --fp-on-action: var(--fp-surface);
   position: relative;
   display: grid;
   min-height: clamp(520px, 72vh, 760px);
@@ -594,8 +597,15 @@ html {
   align-self: center;
   justify-self: center;
   width: min(1080px, calc(100% - 72px));
-  padding: 78px 0 118px;
+  padding: 56px 0 94px;
   text-align: center;
+}
+
+.home-hero .home-statistics {
+  width: min(600px, 100%);
+  margin: 28px auto 0;
+  padding-top: 20px;
+  border-top: 1px solid var(--fp-line);
 }
 
 .home-hero__eyebrow {
@@ -1094,7 +1104,8 @@ html {
   }
 
   .home-hero {
-    min-height: 640px;
+    min-height: min(640px, 80svh);
+    align-content: center;
     margin-top: -24px;
     margin-right: -24px;
     margin-bottom: 36px;
@@ -1109,7 +1120,12 @@ html {
 
   .home-hero__content {
     width: calc(100vw - 48px);
-    padding: 80px 0 130px;
+    padding: clamp(38px, 6svh, 60px) 0 0;
+  }
+
+  .home-hero__eyebrow {
+    margin-bottom: 18px;
+    letter-spacing: clamp(.1em, .52vw, .24em);
   }
 
   .home-hero__pattern-row,
@@ -1123,19 +1139,39 @@ html {
   }
 
   .home-hero__subtitle {
-    font-size: clamp(28px, 9vw, 46px);
-    line-height: 1.08;
+    margin-top: 16px;
+    font-size: clamp(22px, 7.35vw, 46px);
+    line-height: 1.18;
+    text-wrap: balance;
   }
 
   .home-hero__description {
+    margin-top: 18px;
+    font-size: clamp(14px, 3.9vw, 16px);
+    line-height: 1.7;
+  }
+
+  .home-hero .home-hero__actions {
     margin-top: 22px;
+    gap: 8px;
+  }
+
+  .home-hero .home-hero__button {
+    flex: 1 1 auto;
+    min-width: max-content;
+    padding-inline: clamp(6px, 2vw, 12px);
+    font-size: clamp(12px, 3.55vw, 14px);
+  }
+
+  .home-hero .home-statistics {
+    margin-top: 22px;
+    padding-top: 18px;
   }
 
   .home-hero__meta {
-    bottom: 22px;
-    right: 24px;
-    left: 24px;
-    width: auto;
+    position: static;
+    margin: 10px auto 22px;
+    width: min(480px, calc(100% - 48px));
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 8px;
