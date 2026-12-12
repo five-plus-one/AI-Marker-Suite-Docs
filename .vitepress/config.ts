@@ -220,6 +220,7 @@ export default defineConfig({
           { text: '工具', link: '/tools' },
           { text: '更新日志', link: '/changelog' },
           { text: '帮助中心', link: '/support' },
+          { text: '实时统计', link: 'https://statics.aimarking.five-plus-one.com/', target: '_blank', rel: 'noopener noreferrer' },
           { text: '服务状态', link: 'https://status.five-plus-one.com/status/aimarking', target: '_blank' },
           { text: 'Windows 桌面版 (alpha版)', link: '/guide/desktop' },
         ],
