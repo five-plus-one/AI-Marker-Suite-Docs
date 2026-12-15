@@ -83,6 +83,7 @@ keywords: AI批改助手,阅卷平台,平台入口,使用指南,键盘给分,分
 | [文通云](/platforms/wentongyun) | www.wtjy.com | 按队列或按班级的一键给分与保存核对 |
 | [优分优学](/platforms/youfen) | liankao.1000cb.com | 普通单评的键盘给分与保存核对 |
 | [小乐优阅](/platforms/xiaoleyouyue) | yy.eduer.co | 初评题块与多个评分项 |
+| [爱探究](/platforms/aitanjiu) | hn.2tt.net | 单份阅卷、题组分项给分与整批提交 |
 | [享尚学](/platforms/xiangshangxue) | xinluolk.fjjxhl.com | 正常单评、双评与多个评分点 |
 | [云痕大数据](/platforms/yunhen) | ercdmark.eduyunhen.com | 单份正常阅卷、题组总分与保存核对 |
 | [会课阅卷](/platforms/willclass) | t.willclass.com | 待阅答卷的分小题给分与保存核对 |
