@@ -76,6 +76,7 @@ keywords: AI批改助手,阅卷平台,平台入口,使用指南,键盘给分,分
 | [启光优测](/platforms/qiguang) | 学校阅卷地址 | 单份答卷的键盘给分 |
 | [诊学网](/platforms/zhenxue) | 学校门户 → 统考阅卷 | 统考阅卷与单份键盘给分 |
 | [焦作精准教学](/platforms/jzsmartedu) | jzsmartedu.cn → 精准教学 | 普通单评与评分板或键盘给分 |
+| [浙江省 Z20 联盟](/platforms/z20esu) | z20esu.com 及各子域名 | 正评试卷、总分给分、已评进度核对 |
 | [天喻慧学（含惠州）](/platforms/huixue) | hx-webscan.tyhuixue.com / 惠州教育门户 | 普通阅卷的键盘给分与保存核对 |
 | [小闲 AI 网上阅卷](/platforms/xiaoxianai) | ls.xiaoxianai.cn | 普通考试和联考的单题键盘给分 |
 | [园丁邦云阅卷](/platforms/yuandingbang) | yuejuan.yuandingbang.cn | 普通单评、得分点核对与键盘给分 |
