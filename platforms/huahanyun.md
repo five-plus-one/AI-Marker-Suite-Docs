@@ -6,7 +6,7 @@ keywords: 温州云阅卷,华翰云,绑定批阅,键盘给分,AI批改助手,评
 
 # 云阅卷(华翰云)
 
-AI 批改助手支持云阅卷（华翰云）的单题块批改，以及温州云阅卷的单题键盘给分、一键给分和绑定批阅。使用一键给分时，请安装 [1.21.42.4 或更新的稳定版](https://auto-update.aimarking.five-plus-one.com/ota/ai_marker.user.js)，在试改中核对原站总分与拟给分数。
+AI 批改助手支持云阅卷（华翰云）的单题块批改，以及温州云阅卷的单题键盘给分、一键给分和绑定批阅。使用一键给分时，请安装[当前稳定版](https://auto-update.aimarking.five-plus-one.com/ota/ai_marker.user.js)，在试改中核对原站总分与拟给分数。
 
 ## 支持的页面
 

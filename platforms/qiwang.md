@@ -6,7 +6,7 @@ keywords: 启望阅卷,AI批改助手,正常阅卷,分小题评分,答题卡识�
 
 # 启望阅卷
 
-AI 批改助手支持[启望阅卷](https://yunyuejuan.zhengrui-edu.com/)的「正常阅卷」。请安装 1.21.42.5 或更新版本，打开单份待阅答卷。助手按原站小题顺序填分。[安装说明](/guide/installation)
+AI 批改助手支持[启望阅卷](https://yunyuejuan.zhengrui-edu.com/)的「正常阅卷」。请安装当前稳定版，打开单份待阅答卷。助手按原站小题顺序填分。[安装说明](/guide/installation)
 
 ## 开始阅卷
 

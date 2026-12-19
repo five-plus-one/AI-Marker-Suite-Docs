@@ -11,6 +11,7 @@ export function applyPageSeo($,{route,title,article,groups,base}){
   '/':productDescription,
   '/guide/introduction':'了解 AI 批改助手的工作方式与核心功能，查看手写识别、双评仲裁、参考图片、精简输出和评阅历史管理的使用方法。',
   '/platforms/':'按名称查找 AI 批改助手支持的阅卷平台，查看平台入口、适用任务、安装渠道与操作指南。',
+  '/platforms/zsytec':'知心慧学数字校本平台班级阅卷指南，介绍学生与班级关联、单题评分、回评确认和继续下一份答卷的操作步骤。',
   '/feedback/thankyou':'感谢你为 AI 批改助手提供反馈。查看后续交流方式，或返回文档首页继续阅读。',
   '/404':'此页面暂时无法找到。请返回 AI 批改助手文档首页，或搜索安装、配置与阅卷平台指南。',
   '/tools':'AI 批改助手的实用工具入口。安装并启用脚本后，查看评阅历史、检查脚本更新与管理设置。'

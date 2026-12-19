@@ -6,7 +6,7 @@ keywords: 新教育,考试阅卷,按题批改,组合题,分小题评分,AI批改
 
 # 新教育
 
-AI 批改助手支持新教育的考试阅卷和作业按题批改。作业组合题请使用 1.21.42.3 或更新的稳定版脚本。[安装说明](/guide/installation)
+AI 批改助手支持新教育的考试阅卷和作业按题批改。作业组合题请使用当前稳定版脚本。[安装说明](/guide/installation)
 
 <span id="平台简介" class="fp-anchor-alias" aria-hidden="true"></span>
 <span id="技术特点" class="fp-anchor-alias" aria-hidden="true"></span>

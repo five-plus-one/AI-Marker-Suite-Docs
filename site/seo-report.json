@@ -109,7 +109,7 @@
   {
     "route": "/advanced/history",
     "title": "批改历史 | AI 批改助手",
-    "description": "查看所有AI批改记录，支持按时间/方案筛选、查看详情、导出 HTML/CSV/JSON/材料包ZIP 报告、标记待核查记录、批量管理。",
+    "description": "筛选或跨页勾选 AI 批改记录，导出 HTML、CSV、JSON 与材料包 ZIP，并查看待复核答卷及存储提示。",
     "canonical": "https://aimarking.five-plus-one.com/advanced/history",
     "indexable": true,
     "schemas": [
@@ -123,7 +123,7 @@
         "@id": "https://aimarking.five-plus-one.com/advanced/history#page",
         "url": "https://aimarking.five-plus-one.com/advanced/history",
         "name": "批改历史 | AI 批改助手",
-        "description": "查看所有AI批改记录，支持按时间/方案筛选、查看详情、导出 HTML/CSV/JSON/材料包ZIP 报告、标记待核查记录、批量管理。",
+        "description": "筛选或跨页勾选 AI 批改记录，导出 HTML、CSV、JSON 与材料包 ZIP，并查看待复核答卷及存储提示。",
         "inLanguage": "zh-CN",
         "isPartOf": {
           "@id": "https://aimarking.five-plus-one.com/#website"
@@ -201,7 +201,7 @@
   {
     "route": "/changelog",
     "title": "更新日志 | AI 批改助手",
-    "description": "查看 AI 批改助手当前稳定版更新，以及预览版相对稳定版新增的功能、优化与修复。",
+    "description": "查看 AI 批改助手稳定版的最新更新与历史记录，了解预览渠道独有的功能、优化与修复。",
     "canonical": "https://aimarking.five-plus-one.com/changelog",
     "indexable": true,
     "schemas": [
@@ -215,7 +215,7 @@
         "@id": "https://aimarking.five-plus-one.com/changelog#page",
         "url": "https://aimarking.five-plus-one.com/changelog",
         "name": "更新日志 | AI 批改助手",
-        "description": "查看 AI 批改助手当前稳定版更新，以及预览版相对稳定版新增的功能、优化与修复。",
+        "description": "查看 AI 批改助手稳定版的最新更新与历史记录，了解预览渠道独有的功能、优化与修复。",
         "inLanguage": "zh-CN",
         "isPartOf": {
           "@id": "https://aimarking.five-plus-one.com/#website"
@@ -588,9 +588,18 @@
     "schemaData": []
   },
   {
+    "route": "/guide/desktop",
+    "title": "Windows 桌面版（敬请期待） | AI 批改助手",
+    "description": "AI 批改助手 Windows 桌面版正在准备中，后续将在此提供正式的产品说明和安装入口。",
+    "canonical": "https://aimarking.five-plus-one.com/guide/desktop",
+    "indexable": false,
+    "schemas": [],
+    "schemaData": []
+  },
+  {
     "route": "/guide/faq",
     "title": "常见问题 | AI 批改助手",
-    "description": "查找 AI 批改助手在电脑、平板和手机上的使用条件，以及安装权限、账号连接、线路测试、答卷核对和诊断包的处理方法。",
+    "description": "查找 AI 批改助手安装与使用问题，包括油猴存储页卡死、原浏览器备份重装、账号连接和答卷核对。",
     "canonical": "https://aimarking.five-plus-one.com/guide/faq",
     "indexable": true,
     "schemas": [
@@ -604,7 +613,7 @@
         "@id": "https://aimarking.five-plus-one.com/guide/faq#page",
         "url": "https://aimarking.five-plus-one.com/guide/faq",
         "name": "常见问题 | AI 批改助手",
-        "description": "查找 AI 批改助手在电脑、平板和手机上的使用条件，以及安装权限、账号连接、线路测试、答卷核对和诊断包的处理方法。",
+        "description": "查找 AI 批改助手安装与使用问题，包括油猴存储页卡死、原浏览器备份重装、账号连接和答卷核对。",
         "inLanguage": "zh-CN",
         "isPartOf": {
           "@id": "https://aimarking.five-plus-one.com/#website"
@@ -631,7 +640,7 @@
             "name": "什么是 Tampermonkey（油猴）？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Tampermonkey 是一个免费的浏览器扩展（插件），它可以让浏览器运行额外的脚本程序。AI 批改助手就是通过它来运行的。你只需要安装一次，之后脚本会自动更新。"
+              "text": "Tampermonkey 是运行浏览器脚本的扩展。安装扩展和 AI 批改助手脚本后，可在脚本设置中检查更新。"
             }
           },
           {
@@ -647,7 +656,7 @@
             "name": "安装后看不到浮动按钮？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "脚本只在阅卷页面（能看到答题卡图片和分数输入框的页面）上才会激活。请确认：当前页面是已支持平台（如智学网、七天网络、好分数等，完整列表见下方「平台相关」）的阅卷页面页面上能看到学生答题卡图片Tampermonkey 扩展已启用（浏览器右上角图标为黑色，不是灰色）通用油猴脚本安装教程油猴脚本的安装（Tampermonkey 扩展 + 允许用户脚本）是所有脚本的通用步骤，已整理为独立页面：油猴脚本安装指南，含 Edge 新旧版 / Chrome 完整图文与常见问题。"
+              "text": "先在支持平台确认当前任务和给分方式，在原站打开一份待阅答卷，等答题卡与给分栏加载完成。有些平台用给分按钮，有些用输入框；例如文通云要选择「一键给分」。通用油猴脚本安装教程油猴脚本的安装（Tampermonkey 扩展 + 允许用户脚本）是所有脚本的通用步骤，已整理为独立页面：油猴脚本安装指南，含 Edge 新旧版 / Chrome 完整图文与常见问题。"
             }
           },
           {
@@ -687,7 +696,15 @@
             "name": "脚本已启用但页面上还是没有按钮？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "确认当前是阅卷页面（能看到答题卡图片和分数输入框），脚本只在这种页面激活确认平台在支持列表内（见下方「平台相关」）刷新页面——脚本启用后需要刷新才会在已打开的页面上生效点击篡改猴图标确认没有「请启用允许用户脚本」的蓝色提示"
+              "text": "更新或启用脚本后刷新已打开的阅卷页。点击篡改猴图标，确认扩展允许在该网站运行用户脚本。对照平台指南核对任务、给分方式和所需脚本版本。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "油猴存储页卡住，批改助手也打不开？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "先关闭卡住的存储标签页。油猴「实用工具」能打开时，先导出带脚本存储的压缩包。管理面板也打不开时，可以在原来的 Chrome 或 Edge 个人资料里卸载并重装。 备份和恢复步骤 · 完全卸载后重装"
             }
           },
           {
@@ -703,7 +720,7 @@
             "name": "遇到 403 错误怎么办？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "答卷图片返回 403 时，助手会刷新页面尝试恢复。如果仍无法读取，先确认阅卷平台仍处于登录状态，再重新打开待阅答卷。若是 AI 接口返回 403，可在「批改配置 → AI」检查账号连接或密钥权限。"
+              "text": "出现答卷图片读取错误时，先确认阅卷平台仍处于登录状态，并核对当前答卷是否完整显示。助手会按平台支持的方式重试，有时会保留当前答卷，方便你核对后继续。若是批改服务返回 403，可在「批改配置 → AI」检查账号连接或密钥权限。"
             }
           },
           {
@@ -791,7 +808,7 @@
             "name": "分数计算正确，但小题得分与总分不一致？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "请更新至 1.21.22.0 及以上稳定版，重新打开阅卷页面后先试改核对。该版本完整读取小题给分算式，并按小题明细汇总总分。例如 1+0+2=3、0+0+0+1=1、0 对应小题得分 3、1、0，总分 4。此修复适用于各平台的多小题评分、双评与仲裁。已保存的历史成绩需要教师结合评分标准核对，并在平台中复核需要调整的答卷。"
+              "text": "请先更新到当前稳定版，重新打开阅卷页面后用试改核对。稳定版会完整读取小题给分算式，并按小题明细汇总总分。例如 1+0+2=3、0+0+0+1=1、0 对应小题得分 3、1、0，总分 4。此修复适用于各平台的多小题评分、双评与仲裁。已保存的历史成绩需要教师结合评分标准核对，并在平台中复核需要调整的答卷。"
             }
           },
           {
@@ -799,7 +816,7 @@
             "name": "分数填入失败？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "可能是阅卷平台页面结构发生了变化。请检查：当前页面是否为批改页面（包含答题卡和分数输入框）脚本是否为最新版本控制台是否有报错信息"
+              "text": "在平台指南核对当前任务和给分方式。更新脚本后，用试改核对当前答卷、满分、步长和原站提供的给分档位。如果助手提示核对提交结果，先查看原站成绩和当前答卷，再决定是否重试。"
             }
           },
           {
@@ -847,7 +864,7 @@
             "name": "园丁邦云阅卷如何使用？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "请安装 1.21.25.0 或更新的稳定版脚本，进入普通单评的键盘给分页，核对得分点满分、步长和参考答案后先试改。具体操作见园丁邦云阅卷指南。"
+              "text": "请安装当前稳定版脚本，进入普通单评的键盘给分页，核对得分点满分、步长和参考答案后先试改。具体操作见园丁邦云阅卷指南。"
             }
           },
           {
@@ -856,6 +873,14 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "在支持平台中按名称查找阅卷入口、安装要求、适用任务和给分方式。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "知心慧学（数字校本平台）如何使用？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "登录教职工端后，从班级阅卷任务进入待批阅答卷。助手会记录学生姓名和班级，首次确认回评后继续下一份答卷。具体操作见知心慧学阅卷指南。"
             }
           },
           {
@@ -1178,9 +1203,58 @@
     ]
   },
   {
+    "route": "/guide/userscript-storage-recovery",
+    "title": "油猴存储页卡住怎么办 | AI 批改助手",
+    "description": "油猴存储页无响应、AI 批改助手入口消失时，跟着截图在原浏览器备份、清理旧日志、彻底卸载并重装。",
+    "canonical": "https://aimarking.five-plus-one.com/guide/userscript-storage-recovery",
+    "indexable": true,
+    "schemas": [
+      "WebPage",
+      "BreadcrumbList"
+    ],
+    "schemaData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://aimarking.five-plus-one.com/guide/userscript-storage-recovery#page",
+        "url": "https://aimarking.five-plus-one.com/guide/userscript-storage-recovery",
+        "name": "油猴存储页卡住怎么办 | AI 批改助手",
+        "description": "油猴存储页无响应、AI 批改助手入口消失时，跟着截图在原浏览器备份、清理旧日志、彻底卸载并重装。",
+        "inLanguage": "zh-CN",
+        "isPartOf": {
+          "@id": "https://aimarking.five-plus-one.com/#website"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "首页",
+            "item": "https://aimarking.five-plus-one.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "入门",
+            "item": "https://aimarking.five-plus-one.com/guide/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "油猴存储页卡住怎么办",
+            "item": "https://aimarking.five-plus-one.com/guide/userscript-storage-recovery"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "route": "/",
     "title": "AI 批改助手 — 让 AI 替你改卷",
-    "description": "AI 批改助手是开源的浏览器阅卷脚本，支持 57 个阅卷平台。提供手写识别、按标准评分、双评仲裁、分小题评分与历史导出，配有电脑和平板安装及批改配置指南。",
+    "description": "AI 批改助手的开源浏览器脚本支持 74 个阅卷平台，可识别手写作答、按评分标准给分、使用双评仲裁并导出评阅历史。",
     "canonical": "https://aimarking.five-plus-one.com/",
     "indexable": true,
     "schemas": [
@@ -1195,7 +1269,7 @@
         "@id": "https://aimarking.five-plus-one.com/#page",
         "url": "https://aimarking.five-plus-one.com/",
         "name": "AI 批改助手 — 让 AI 替你改卷",
-        "description": "AI 批改助手是开源的浏览器阅卷脚本，支持 57 个阅卷平台。提供手写识别、按标准评分、双评仲裁、分小题评分与历史导出，配有电脑和平板安装及批改配置指南。",
+        "description": "AI 批改助手的开源浏览器脚本支持 74 个阅卷平台，可识别手写作答、按评分标准给分、使用双评仲裁并导出评阅历史。",
         "inLanguage": "zh-CN",
         "isPartOf": {
           "@id": "https://aimarking.five-plus-one.com/#website"
@@ -1223,14 +1297,14 @@
         "name": "AI 批改助手",
         "alternateName": "AI-Marker-Suite",
         "url": "https://aimarking.five-plus-one.com/",
-        "description": "AI 批改助手是开源的浏览器阅卷脚本，支持 57 个阅卷平台。提供手写识别、按标准评分、双评仲裁、分小题评分与历史导出，配有电脑和平板安装及批改配置指南。",
-        "softwareVersion": "1.21.35.6",
-        "datePublished": "2026-11-22",
+        "description": "AI 批改助手的开源浏览器脚本支持 74 个阅卷平台，可识别手写作答、按评分标准给分、使用双评仲裁并导出评阅历史。",
+        "softwareVersion": "1.21.75.1",
+        "datePublished": "2026-12-19",
         "downloadUrl": "https://auto-update.aimarking.five-plus-one.com/ota/ai_marker.user.js",
         "featureList": [
           "手写答案识别与按标准评分",
-          "普通、试改、无人值守与双评仲裁",
-          "双评合并策略与自定义给分步长",
+          "普通、试改和无人值守批改",
+          "双评仲裁与自定义给分步长",
           "参考图片与学生答卷分别识别",
           "精简输出（实验性）",
           "评阅历史与 HTML、CSV、JSON、材料包 ZIP 导出",
@@ -1489,6 +1563,55 @@
     ]
   },
   {
+    "route": "/platforms/aitanjiu",
+    "title": "爱探究智能阅卷系统 | AI 批改助手",
+    "description": "在爱探究按题块批改答卷，读取各小题的满分与分值间隔，试改核对后逐份保存或整批提交。",
+    "canonical": "https://aimarking.five-plus-one.com/platforms/aitanjiu",
+    "indexable": true,
+    "schemas": [
+      "WebPage",
+      "BreadcrumbList"
+    ],
+    "schemaData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://aimarking.five-plus-one.com/platforms/aitanjiu#page",
+        "url": "https://aimarking.five-plus-one.com/platforms/aitanjiu",
+        "name": "爱探究智能阅卷系统 | AI 批改助手",
+        "description": "在爱探究按题块批改答卷，读取各小题的满分与分值间隔，试改核对后逐份保存或整批提交。",
+        "inLanguage": "zh-CN",
+        "isPartOf": {
+          "@id": "https://aimarking.five-plus-one.com/#website"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "首页",
+            "item": "https://aimarking.five-plus-one.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "支持平台",
+            "item": "https://aimarking.five-plus-one.com/platforms/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "爱探究智能阅卷系统",
+            "item": "https://aimarking.five-plus-one.com/platforms/aitanjiu"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "route": "/platforms/ajia",
     "title": "A佳教育适配 | AI 批改助手",
     "description": "A佳教育使用指南：逐项评分与确认提交。查看平台入口、批改设置、操作要求与常见问题。",
@@ -1540,7 +1663,7 @@
   {
     "route": "/platforms/ameqp",
     "title": "AMEQP网上评卷适配 | AI 批改助手",
-    "description": "AMEQP网上评卷使用指南：单题或多评分项批改与提交核对。查看平台入口、批改设置、操作要求与常见问题。",
+    "description": "AMEQP 网上评卷使用指南，涵盖大写与小写阅卷入口、单题和多评分项批改，以及助手按钮未出现时的排查方法。",
     "canonical": "https://aimarking.five-plus-one.com/platforms/ameqp",
     "indexable": true,
     "schemas": [
@@ -1554,7 +1677,7 @@
         "@id": "https://aimarking.five-plus-one.com/platforms/ameqp#page",
         "url": "https://aimarking.five-plus-one.com/platforms/ameqp",
         "name": "AMEQP网上评卷适配 | AI 批改助手",
-        "description": "AMEQP网上评卷使用指南：单题或多评分项批改与提交核对。查看平台入口、批改设置、操作要求与常见问题。",
+        "description": "AMEQP 网上评卷使用指南，涵盖大写与小写阅卷入口、单题和多评分项批改，以及助手按钮未出现时的排查方法。",
         "inLanguage": "zh-CN",
         "isPartOf": {
           "@id": "https://aimarking.five-plus-one.com/#website"
@@ -1685,6 +1808,55 @@
     ]
   },
   {
+    "route": "/platforms/bolexue",
+    "title": "博乐学云阅卷系统使用指南 | AI 批改助手",
+    "description": "在博乐学批改待阅答卷或回评已阅答卷，核对题号、满分和建议分数后保存结果。",
+    "canonical": "https://aimarking.five-plus-one.com/platforms/bolexue",
+    "indexable": true,
+    "schemas": [
+      "WebPage",
+      "BreadcrumbList"
+    ],
+    "schemaData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://aimarking.five-plus-one.com/platforms/bolexue#page",
+        "url": "https://aimarking.five-plus-one.com/platforms/bolexue",
+        "name": "博乐学云阅卷系统使用指南 | AI 批改助手",
+        "description": "在博乐学批改待阅答卷或回评已阅答卷，核对题号、满分和建议分数后保存结果。",
+        "inLanguage": "zh-CN",
+        "isPartOf": {
+          "@id": "https://aimarking.five-plus-one.com/#website"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "首页",
+            "item": "https://aimarking.five-plus-one.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "支持平台",
+            "item": "https://aimarking.five-plus-one.com/platforms/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "博乐学云阅卷系统",
+            "item": "https://aimarking.five-plus-one.com/platforms/bolexue"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "route": "/platforms/c30",
     "title": "C30教育云适配 | AI 批改助手",
     "description": "C30教育云使用指南：答题卡识别、快捷给分与平台提交设置。查看平台入口、批改设置、操作要求与常见问题。",
@@ -1734,9 +1906,156 @@
     ]
   },
   {
+    "route": "/platforms/congyi",
+    "title": "从一教育阅卷使用指南 | AI 批改助手",
+    "description": "在从一教育选择单份阅卷或多人模式，核对给分项与评分档位，试改后确认提交。",
+    "canonical": "https://aimarking.five-plus-one.com/platforms/congyi",
+    "indexable": true,
+    "schemas": [
+      "WebPage",
+      "BreadcrumbList"
+    ],
+    "schemaData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://aimarking.five-plus-one.com/platforms/congyi#page",
+        "url": "https://aimarking.five-plus-one.com/platforms/congyi",
+        "name": "从一教育阅卷使用指南 | AI 批改助手",
+        "description": "在从一教育选择单份阅卷或多人模式，核对给分项与评分档位，试改后确认提交。",
+        "inLanguage": "zh-CN",
+        "isPartOf": {
+          "@id": "https://aimarking.five-plus-one.com/#website"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "首页",
+            "item": "https://aimarking.five-plus-one.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "支持平台",
+            "item": "https://aimarking.five-plus-one.com/platforms/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "从一教育",
+            "item": "https://aimarking.five-plus-one.com/platforms/congyi"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "route": "/platforms/dameijia",
+    "title": "达美嘉阅卷使用指南 | AI 批改助手",
+    "description": "在达美嘉学校阅卷入口试改普通单题，核对整题得分并继续批阅同题答卷。",
+    "canonical": "https://aimarking.five-plus-one.com/platforms/dameijia",
+    "indexable": true,
+    "schemas": [
+      "WebPage",
+      "BreadcrumbList"
+    ],
+    "schemaData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://aimarking.five-plus-one.com/platforms/dameijia#page",
+        "url": "https://aimarking.five-plus-one.com/platforms/dameijia",
+        "name": "达美嘉阅卷使用指南 | AI 批改助手",
+        "description": "在达美嘉学校阅卷入口试改普通单题，核对整题得分并继续批阅同题答卷。",
+        "inLanguage": "zh-CN",
+        "isPartOf": {
+          "@id": "https://aimarking.five-plus-one.com/#website"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "首页",
+            "item": "https://aimarking.five-plus-one.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "支持平台",
+            "item": "https://aimarking.five-plus-one.com/platforms/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "达美嘉",
+            "item": "https://aimarking.five-plus-one.com/platforms/dameijia"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "route": "/platforms/dcesa",
+    "title": "教学质量监测管理系统使用说明 | AI 批改助手",
+    "description": "在 dcesa.cn 的区级正评中使用 AI 批改助手，设置给分板、核对评分标准并试改。",
+    "canonical": "https://aimarking.five-plus-one.com/platforms/dcesa",
+    "indexable": true,
+    "schemas": [
+      "WebPage",
+      "BreadcrumbList"
+    ],
+    "schemaData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://aimarking.five-plus-one.com/platforms/dcesa#page",
+        "url": "https://aimarking.five-plus-one.com/platforms/dcesa",
+        "name": "教学质量监测管理系统使用说明 | AI 批改助手",
+        "description": "在 dcesa.cn 的区级正评中使用 AI 批改助手，设置给分板、核对评分标准并试改。",
+        "inLanguage": "zh-CN",
+        "isPartOf": {
+          "@id": "https://aimarking.five-plus-one.com/#website"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "首页",
+            "item": "https://aimarking.five-plus-one.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "支持平台",
+            "item": "https://aimarking.five-plus-one.com/platforms/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "教学质量监测管理系统",
+            "item": "https://aimarking.five-plus-one.com/platforms/dcesa"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "route": "/platforms/dongni",
     "title": "懂你系统 | AI 批改助手",
-    "description": "懂你系统使用指南：按题批改与试改核对。查看平台入口、批改设置、操作要求与常见问题。",
+    "description": "在懂你教育的单份按题阅卷中使用评分板或键盘打分，试改核对得分，确认提交后继续批阅同题答卷。",
     "canonical": "https://aimarking.five-plus-one.com/platforms/dongni",
     "indexable": true,
     "schemas": [
@@ -1750,7 +2069,7 @@
         "@id": "https://aimarking.five-plus-one.com/platforms/dongni#page",
         "url": "https://aimarking.five-plus-one.com/platforms/dongni",
         "name": "懂你系统 | AI 批改助手",
-        "description": "懂你系统使用指南：按题批改与试改核对。查看平台入口、批改设置、操作要求与常见问题。",
+        "description": "在懂你教育的单份按题阅卷中使用评分板或键盘打分，试改核对得分，确认提交后继续批阅同题答卷。",
         "inLanguage": "zh-CN",
         "isPartOf": {
           "@id": "https://aimarking.five-plus-one.com/#website"
@@ -1777,6 +2096,55 @@
             "position": 3,
             "name": "懂你系统",
             "item": "https://aimarking.five-plus-one.com/platforms/dongni"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "route": "/platforms/dongtai",
+    "title": "东台智慧测评阅卷指南 | AI 批改助手",
+    "description": "从首页待办进入单评题块，核对当前答卷和满分，用评分板或键盘填分，并检查提交结果。",
+    "canonical": "https://aimarking.five-plus-one.com/platforms/dongtai",
+    "indexable": true,
+    "schemas": [
+      "WebPage",
+      "BreadcrumbList"
+    ],
+    "schemaData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://aimarking.five-plus-one.com/platforms/dongtai#page",
+        "url": "https://aimarking.five-plus-one.com/platforms/dongtai",
+        "name": "东台智慧测评阅卷指南 | AI 批改助手",
+        "description": "从首页待办进入单评题块，核对当前答卷和满分，用评分板或键盘填分，并检查提交结果。",
+        "inLanguage": "zh-CN",
+        "isPartOf": {
+          "@id": "https://aimarking.five-plus-one.com/#website"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "首页",
+            "item": "https://aimarking.five-plus-one.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "支持平台",
+            "item": "https://aimarking.five-plus-one.com/platforms/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "东台智慧测评",
+            "item": "https://aimarking.five-plus-one.com/platforms/dongtai"
           }
         ]
       }
@@ -1826,6 +2194,55 @@
             "position": 3,
             "name": "爱多分",
             "item": "https://aimarking.five-plus-one.com/platforms/eiduo"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "route": "/platforms/fuulea",
+    "title": "Fuulea 阅卷使用指南 | AI 批改助手",
+    "description": "在 Fuulea 阅卷打开待阅答卷，按给分点和步长试改，确认保存后继续批阅同题答卷。",
+    "canonical": "https://aimarking.five-plus-one.com/platforms/fuulea",
+    "indexable": true,
+    "schemas": [
+      "WebPage",
+      "BreadcrumbList"
+    ],
+    "schemaData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://aimarking.five-plus-one.com/platforms/fuulea#page",
+        "url": "https://aimarking.five-plus-one.com/platforms/fuulea",
+        "name": "Fuulea 阅卷使用指南 | AI 批改助手",
+        "description": "在 Fuulea 阅卷打开待阅答卷，按给分点和步长试改，确认保存后继续批阅同题答卷。",
+        "inLanguage": "zh-CN",
+        "isPartOf": {
+          "@id": "https://aimarking.five-plus-one.com/#website"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "首页",
+            "item": "https://aimarking.five-plus-one.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "支持平台",
+            "item": "https://aimarking.five-plus-one.com/platforms/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Fuulea 阅卷",
+            "item": "https://aimarking.five-plus-one.com/platforms/fuulea"
           }
         ]
       }
@@ -1882,8 +2299,8 @@
   },
   {
     "route": "/platforms/guangda",
-    "title": "光大阅卷适配 | AI 批改助手",
-    "description": "光大阅卷使用指南：给分点选择与分小题评分。查看平台入口、批改设置、操作要求与常见问题。",
+    "title": "光大阅卷使用指南 | AI 批改助手",
+    "description": "在光大阅卷的考试入口打开单份阅卷，使用给分点批改当前小题。查看安装要求、平台设置、试改和常见问题。",
     "canonical": "https://aimarking.five-plus-one.com/platforms/guangda",
     "indexable": true,
     "schemas": [
@@ -1896,8 +2313,8 @@
         "@type": "WebPage",
         "@id": "https://aimarking.five-plus-one.com/platforms/guangda#page",
         "url": "https://aimarking.five-plus-one.com/platforms/guangda",
-        "name": "光大阅卷适配 | AI 批改助手",
-        "description": "光大阅卷使用指南：给分点选择与分小题评分。查看平台入口、批改设置、操作要求与常见问题。",
+        "name": "光大阅卷使用指南 | AI 批改助手",
+        "description": "在光大阅卷的考试入口打开单份阅卷，使用给分点批改当前小题。查看安装要求、平台设置、试改和常见问题。",
         "inLanguage": "zh-CN",
         "isPartOf": {
           "@id": "https://aimarking.five-plus-one.com/#website"
@@ -2464,8 +2881,8 @@
   },
   {
     "route": "/platforms/jiukexing",
-    "title": "九科星适配（考试阅卷 + 作业系统） | AI 批改助手",
-    "description": "九科星（考试阅卷 + 作业系统）使用指南：考试阅卷与按题批改作业。查看平台入口、批改设置、操作要求与常见问题。",
+    "title": "九科星考试阅卷与作业批改指南 | AI 批改助手",
+    "description": "在九科星使用考试阅卷和按题批阅作业，核对题号、小题满分、给分设置与保存结果。",
     "canonical": "https://aimarking.five-plus-one.com/platforms/jiukexing",
     "indexable": true,
     "schemas": [
@@ -2478,8 +2895,8 @@
         "@type": "WebPage",
         "@id": "https://aimarking.five-plus-one.com/platforms/jiukexing#page",
         "url": "https://aimarking.five-plus-one.com/platforms/jiukexing",
-        "name": "九科星适配（考试阅卷 + 作业系统） | AI 批改助手",
-        "description": "九科星（考试阅卷 + 作业系统）使用指南：考试阅卷与按题批改作业。查看平台入口、批改设置、操作要求与常见问题。",
+        "name": "九科星考试阅卷与作业批改指南 | AI 批改助手",
+        "description": "在九科星使用考试阅卷和按题批阅作业，核对题号、小题满分、给分设置与保存结果。",
         "inLanguage": "zh-CN",
         "isPartOf": {
           "@id": "https://aimarking.five-plus-one.com/#website"
@@ -2561,6 +2978,55 @@
     ]
   },
   {
+    "route": "/platforms/jtyjy",
+    "title": "金太阳考试服务云平台使用指南 | AI 批改助手",
+    "description": "从金太阳考试中心进入网上阅卷，核对题号、满分和给分档位，试改后确认保存结果。",
+    "canonical": "https://aimarking.five-plus-one.com/platforms/jtyjy",
+    "indexable": true,
+    "schemas": [
+      "WebPage",
+      "BreadcrumbList"
+    ],
+    "schemaData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://aimarking.five-plus-one.com/platforms/jtyjy#page",
+        "url": "https://aimarking.five-plus-one.com/platforms/jtyjy",
+        "name": "金太阳考试服务云平台使用指南 | AI 批改助手",
+        "description": "从金太阳考试中心进入网上阅卷，核对题号、满分和给分档位，试改后确认保存结果。",
+        "inLanguage": "zh-CN",
+        "isPartOf": {
+          "@id": "https://aimarking.five-plus-one.com/#website"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "首页",
+            "item": "https://aimarking.five-plus-one.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "支持平台",
+            "item": "https://aimarking.five-plus-one.com/platforms/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "金太阳考试服务云平台",
+            "item": "https://aimarking.five-plus-one.com/platforms/jtyjy"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "route": "/platforms/jzsmartedu",
     "title": "焦作精准教学阅卷使用说明 | AI 批改助手",
     "description": "焦作精准教学使用指南：普通单评与评分板或键盘给分。查看平台入口、批改设置、操作要求与常见问题。",
@@ -2604,6 +3070,55 @@
             "position": 3,
             "name": "焦作精准教学",
             "item": "https://aimarking.five-plus-one.com/platforms/jzsmartedu"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "route": "/platforms/kaow",
+    "title": "考网阅卷使用指南 | AI 批改助手",
+    "description": "在考网普通正评中使用键盘敲分，试改并核对整题得分，提交后继续批阅同题答卷。",
+    "canonical": "https://aimarking.five-plus-one.com/platforms/kaow",
+    "indexable": true,
+    "schemas": [
+      "WebPage",
+      "BreadcrumbList"
+    ],
+    "schemaData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://aimarking.five-plus-one.com/platforms/kaow#page",
+        "url": "https://aimarking.five-plus-one.com/platforms/kaow",
+        "name": "考网阅卷使用指南 | AI 批改助手",
+        "description": "在考网普通正评中使用键盘敲分，试改并核对整题得分，提交后继续批阅同题答卷。",
+        "inLanguage": "zh-CN",
+        "isPartOf": {
+          "@id": "https://aimarking.five-plus-one.com/#website"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "首页",
+            "item": "https://aimarking.five-plus-one.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "支持平台",
+            "item": "https://aimarking.five-plus-one.com/platforms/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "考网",
+            "item": "https://aimarking.five-plus-one.com/platforms/kaow"
           }
         ]
       }
@@ -2855,6 +3370,55 @@
     ]
   },
   {
+    "route": "/platforms/mxlm",
+    "title": "辽宁名校联盟阅卷服务平台使用指南 | AI 批改助手",
+    "description": "在辽宁名校联盟阅卷服务平台按题批改，核对各小题满分和给分步长，确认保存后继续同题阅卷。",
+    "canonical": "https://aimarking.five-plus-one.com/platforms/mxlm",
+    "indexable": true,
+    "schemas": [
+      "WebPage",
+      "BreadcrumbList"
+    ],
+    "schemaData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://aimarking.five-plus-one.com/platforms/mxlm#page",
+        "url": "https://aimarking.five-plus-one.com/platforms/mxlm",
+        "name": "辽宁名校联盟阅卷服务平台使用指南 | AI 批改助手",
+        "description": "在辽宁名校联盟阅卷服务平台按题批改，核对各小题满分和给分步长，确认保存后继续同题阅卷。",
+        "inLanguage": "zh-CN",
+        "isPartOf": {
+          "@id": "https://aimarking.five-plus-one.com/#website"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "首页",
+            "item": "https://aimarking.five-plus-one.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "支持平台",
+            "item": "https://aimarking.five-plus-one.com/platforms/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "辽宁名校联盟阅卷服务平台",
+            "item": "https://aimarking.five-plus-one.com/platforms/mxlm"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "route": "/platforms/nhcisc",
     "title": "南昊AI教学提分平台适配 | AI 批改助手",
     "description": "南昊AI教学提分平台使用指南：答题卡识别、满分核对与提交。查看平台入口、批改设置、操作要求与常见问题。",
@@ -2996,6 +3560,55 @@
             "position": 3,
             "name": "七天网络",
             "item": "https://aimarking.five-plus-one.com/platforms/qitian"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "route": "/platforms/qiwang",
+    "title": "启望阅卷使用指南 | AI 批改助手",
+    "description": "在启望阅卷的正常阅卷页面读取答题卡、按参考答案试改、逐项核对分数并提交。",
+    "canonical": "https://aimarking.five-plus-one.com/platforms/qiwang",
+    "indexable": true,
+    "schemas": [
+      "WebPage",
+      "BreadcrumbList"
+    ],
+    "schemaData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://aimarking.five-plus-one.com/platforms/qiwang#page",
+        "url": "https://aimarking.five-plus-one.com/platforms/qiwang",
+        "name": "启望阅卷使用指南 | AI 批改助手",
+        "description": "在启望阅卷的正常阅卷页面读取答题卡、按参考答案试改、逐项核对分数并提交。",
+        "inLanguage": "zh-CN",
+        "isPartOf": {
+          "@id": "https://aimarking.five-plus-one.com/#website"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "首页",
+            "item": "https://aimarking.five-plus-one.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "支持平台",
+            "item": "https://aimarking.five-plus-one.com/platforms/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "启望阅卷",
+            "item": "https://aimarking.five-plus-one.com/platforms/qiwang"
           }
         ]
       }
@@ -3198,6 +3811,55 @@
     ]
   },
   {
+    "route": "/platforms/txdat",
+    "title": "铭牍阅卷使用指南 | AI 批改助手",
+    "description": "在铭牍阅卷的正常卷页面使用键盘给分，核对当前题的答卷和建议分数，提交后继续批阅同一道题。",
+    "canonical": "https://aimarking.five-plus-one.com/platforms/txdat",
+    "indexable": true,
+    "schemas": [
+      "WebPage",
+      "BreadcrumbList"
+    ],
+    "schemaData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://aimarking.five-plus-one.com/platforms/txdat#page",
+        "url": "https://aimarking.five-plus-one.com/platforms/txdat",
+        "name": "铭牍阅卷使用指南 | AI 批改助手",
+        "description": "在铭牍阅卷的正常卷页面使用键盘给分，核对当前题的答卷和建议分数，提交后继续批阅同一道题。",
+        "inLanguage": "zh-CN",
+        "isPartOf": {
+          "@id": "https://aimarking.five-plus-one.com/#website"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "首页",
+            "item": "https://aimarking.five-plus-one.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "支持平台",
+            "item": "https://aimarking.five-plus-one.com/platforms/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "铭牍阅卷",
+            "item": "https://aimarking.five-plus-one.com/platforms/txdat"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "route": "/platforms/weicom",
     "title": "威科姆（悦卷通）适配 | AI 批改助手",
     "description": "威科姆（悦卷通）使用指南：多小题评分与给分方式选择。查看平台入口、批改设置、操作要求与常见问题。",
@@ -3249,7 +3911,7 @@
   {
     "route": "/platforms/wentongyun",
     "title": "文通云阅卷使用说明 | AI 批改助手",
-    "description": "在文通云单题一键给分页使用 AI 批改助手，核对答案、满分与给分档位，确认提交结果后继续阅卷。",
+    "description": "在文通云按班级或按队列阅卷时使用一键给分，核对当前答卷、给分档位和保存结果。",
     "canonical": "https://aimarking.five-plus-one.com/platforms/wentongyun",
     "indexable": true,
     "schemas": [
@@ -3263,7 +3925,7 @@
         "@id": "https://aimarking.five-plus-one.com/platforms/wentongyun#page",
         "url": "https://aimarking.five-plus-one.com/platforms/wentongyun",
         "name": "文通云阅卷使用说明 | AI 批改助手",
-        "description": "在文通云单题一键给分页使用 AI 批改助手，核对答案、满分与给分档位，确认提交结果后继续阅卷。",
+        "description": "在文通云按班级或按队列阅卷时使用一键给分，核对当前答卷、给分档位和保存结果。",
         "inLanguage": "zh-CN",
         "isPartOf": {
           "@id": "https://aimarking.five-plus-one.com/#website"
@@ -3290,6 +3952,55 @@
             "position": 3,
             "name": "文通云",
             "item": "https://aimarking.five-plus-one.com/platforms/wentongyun"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "route": "/platforms/willclass",
+    "title": "会课阅卷使用指南 | AI 批改助手",
+    "description": "在会课阅卷打开待阅答卷，关闭自动提交分数，按小题核对得分与原站保存结果。",
+    "canonical": "https://aimarking.five-plus-one.com/platforms/willclass",
+    "indexable": true,
+    "schemas": [
+      "WebPage",
+      "BreadcrumbList"
+    ],
+    "schemaData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://aimarking.five-plus-one.com/platforms/willclass#page",
+        "url": "https://aimarking.five-plus-one.com/platforms/willclass",
+        "name": "会课阅卷使用指南 | AI 批改助手",
+        "description": "在会课阅卷打开待阅答卷，关闭自动提交分数，按小题核对得分与原站保存结果。",
+        "inLanguage": "zh-CN",
+        "isPartOf": {
+          "@id": "https://aimarking.five-plus-one.com/#website"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "首页",
+            "item": "https://aimarking.five-plus-one.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "支持平台",
+            "item": "https://aimarking.five-plus-one.com/platforms/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "会课阅卷",
+            "item": "https://aimarking.five-plus-one.com/platforms/willclass"
           }
         ]
       }
@@ -3339,6 +4050,55 @@
             "position": 3,
             "name": "五岳阅卷",
             "item": "https://aimarking.five-plus-one.com/platforms/wuyue"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "route": "/platforms/xbzt",
+    "title": "小步智堂使用说明 | AI 批改助手",
+    "description": "在小步智堂的任务阅卷页核对题目、配置参考答案、试改并提交分数。",
+    "canonical": "https://aimarking.five-plus-one.com/platforms/xbzt",
+    "indexable": true,
+    "schemas": [
+      "WebPage",
+      "BreadcrumbList"
+    ],
+    "schemaData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://aimarking.five-plus-one.com/platforms/xbzt#page",
+        "url": "https://aimarking.five-plus-one.com/platforms/xbzt",
+        "name": "小步智堂使用说明 | AI 批改助手",
+        "description": "在小步智堂的任务阅卷页核对题目、配置参考答案、试改并提交分数。",
+        "inLanguage": "zh-CN",
+        "isPartOf": {
+          "@id": "https://aimarking.five-plus-one.com/#website"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "首页",
+            "item": "https://aimarking.five-plus-one.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "支持平台",
+            "item": "https://aimarking.five-plus-one.com/platforms/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "小步智堂",
+            "item": "https://aimarking.five-plus-one.com/platforms/xbzt"
           }
         ]
       }
@@ -3542,8 +4302,8 @@
   },
   {
     "route": "/platforms/xinjiaoyu",
-    "title": "新教育适配 | AI 批改助手",
-    "description": "新教育使用指南：考试阅卷与作业批改。查看平台入口、批改设置、操作要求与常见问题。",
+    "title": "新教育阅卷使用指南 | AI 批改助手",
+    "description": "在新教育进行考试阅卷和按题批改作业，核对作答、整题或小题分数，并确认保存及换卷。",
     "canonical": "https://aimarking.five-plus-one.com/platforms/xinjiaoyu",
     "indexable": true,
     "schemas": [
@@ -3556,8 +4316,8 @@
         "@type": "WebPage",
         "@id": "https://aimarking.five-plus-one.com/platforms/xinjiaoyu#page",
         "url": "https://aimarking.five-plus-one.com/platforms/xinjiaoyu",
-        "name": "新教育适配 | AI 批改助手",
-        "description": "新教育使用指南：考试阅卷与作业批改。查看平台入口、批改设置、操作要求与常见问题。",
+        "name": "新教育阅卷使用指南 | AI 批改助手",
+        "description": "在新教育进行考试阅卷和按题批改作业，核对作答、整题或小题分数，并确认保存及换卷。",
         "inLanguage": "zh-CN",
         "isPartOf": {
           "@id": "https://aimarking.five-plus-one.com/#website"
@@ -3884,6 +4644,55 @@
     ]
   },
   {
+    "route": "/platforms/yjzhixue",
+    "title": "云教智学阅卷使用指南 | AI 批改助手",
+    "description": "在云教智学的正常卷页面关闭快速阅卷和自动提交，试改整题分数并核对保存结果。",
+    "canonical": "https://aimarking.five-plus-one.com/platforms/yjzhixue",
+    "indexable": true,
+    "schemas": [
+      "WebPage",
+      "BreadcrumbList"
+    ],
+    "schemaData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://aimarking.five-plus-one.com/platforms/yjzhixue#page",
+        "url": "https://aimarking.five-plus-one.com/platforms/yjzhixue",
+        "name": "云教智学阅卷使用指南 | AI 批改助手",
+        "description": "在云教智学的正常卷页面关闭快速阅卷和自动提交，试改整题分数并核对保存结果。",
+        "inLanguage": "zh-CN",
+        "isPartOf": {
+          "@id": "https://aimarking.five-plus-one.com/#website"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "首页",
+            "item": "https://aimarking.five-plus-one.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "支持平台",
+            "item": "https://aimarking.five-plus-one.com/platforms/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "云教智学",
+            "item": "https://aimarking.five-plus-one.com/platforms/yjzhixue"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "route": "/platforms/youfen",
     "title": "优分优学 | AI 批改助手",
     "description": "优分优学阅卷使用指南：普通单评的键盘给分，核对本题合法分值与评分标准，试改确认后保存成绩。",
@@ -4178,6 +4987,55 @@
     ]
   },
   {
+    "route": "/platforms/yunhen",
+    "title": "云痕大数据阅卷使用指南 | AI 批改助手",
+    "description": "在云痕大数据的单份正常阅卷中读取答题卡，按题组总分试改并核对提交结果。",
+    "canonical": "https://aimarking.five-plus-one.com/platforms/yunhen",
+    "indexable": true,
+    "schemas": [
+      "WebPage",
+      "BreadcrumbList"
+    ],
+    "schemaData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://aimarking.five-plus-one.com/platforms/yunhen#page",
+        "url": "https://aimarking.five-plus-one.com/platforms/yunhen",
+        "name": "云痕大数据阅卷使用指南 | AI 批改助手",
+        "description": "在云痕大数据的单份正常阅卷中读取答题卡，按题组总分试改并核对提交结果。",
+        "inLanguage": "zh-CN",
+        "isPartOf": {
+          "@id": "https://aimarking.five-plus-one.com/#website"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "首页",
+            "item": "https://aimarking.five-plus-one.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "支持平台",
+            "item": "https://aimarking.five-plus-one.com/platforms/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "云痕大数据",
+            "item": "https://aimarking.five-plus-one.com/platforms/yunhen"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "route": "/platforms/yunyuejuan",
     "title": "云阅卷适配 | AI 批改助手",
     "description": "云阅卷使用指南：内网阅卷与分小题评分。查看平台入口、批改设置、操作要求与常见问题。",
@@ -4319,6 +5177,55 @@
             "position": 3,
             "name": "智学网",
             "item": "https://aimarking.five-plus-one.com/platforms/zhixue"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "route": "/platforms/zsytec",
+    "title": "知心慧学（数字校本平台）阅卷指南 | AI 批改助手",
+    "description": "知心慧学数字校本平台班级阅卷指南，介绍学生与班级关联、单题评分、回评确认和继续下一份答卷的操作步骤。",
+    "canonical": "https://aimarking.five-plus-one.com/platforms/zsytec",
+    "indexable": true,
+    "schemas": [
+      "WebPage",
+      "BreadcrumbList"
+    ],
+    "schemaData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://aimarking.five-plus-one.com/platforms/zsytec#page",
+        "url": "https://aimarking.five-plus-one.com/platforms/zsytec",
+        "name": "知心慧学（数字校本平台）阅卷指南 | AI 批改助手",
+        "description": "知心慧学数字校本平台班级阅卷指南，介绍学生与班级关联、单题评分、回评确认和继续下一份答卷的操作步骤。",
+        "inLanguage": "zh-CN",
+        "isPartOf": {
+          "@id": "https://aimarking.five-plus-one.com/#website"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "首页",
+            "item": "https://aimarking.five-plus-one.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "支持平台",
+            "item": "https://aimarking.five-plus-one.com/platforms/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "知心慧学（数字校本平台）",
+            "item": "https://aimarking.five-plus-one.com/platforms/zsytec"
           }
         ]
       }
