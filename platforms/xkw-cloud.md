@@ -10,7 +10,7 @@ AI 批改助手支持学科网云阅卷的普通阅卷任务，可在「一键�
 
 ## 开始使用
 
-1. 按[安装说明](/guide/installation)更新至 1.21.29.0 或更新版本。从[学科网云阅卷入口](https://xycp.xkw.com/static-v2/exam/index.html#/exam/index)登录教师账号。
+1. 按[安装说明](/guide/installation)更新至当前稳定版。从[学科网云阅卷入口](https://xycp.xkw.com/static-v2/exam/index.html#/exam/index)登录教师账号。
 2. 打开考试、科目和待阅卷的题块，展开「一键给分」或「计算器给分」。在「一键给分」面板，助手会在填分前关闭「自动给分」。
 3. 打开助手设置，核对当前题块和满分，填写参考答案、评分标准及给分步长。
 4. 先在[试改模式](/modes/trial)核对作答和得分，再按任务的评分要求提交。

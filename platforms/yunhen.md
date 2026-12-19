@@ -6,7 +6,7 @@ keywords: 云痕大数据,云痕阅卷,单份正常阅卷,题组总分,AI批改�
 
 # 云痕大数据
 
-AI 批改助手支持[云痕大数据阅卷](https://ercdmark.eduyunhen.com/)的单份正常阅卷。合并给分时，按原站评分栏填写题组总分。请安装 1.21.42.7 或更新版本。[安装说明](/guide/installation)
+AI 批改助手支持[云痕大数据阅卷](https://ercdmark.eduyunhen.com/)的单份正常阅卷。合并给分时，按原站评分栏填写题组总分。请安装当前稳定版。[安装说明](/guide/installation)
 
 ## 开始阅卷
 

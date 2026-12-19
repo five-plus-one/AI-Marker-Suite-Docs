@@ -20,7 +20,7 @@ for(const page of records){
     if(url.origin===origin&&(route===desktopHref||route===desktopRoute)&&!href.startsWith('#')){
       const group=$(a).closest('.VPNavBarMenuGroup, .VPNavScreenMenuGroup');
       assert.equal(group.find('button').first().text().trim(),'更多','Desktop link belongs to 更多: '+page.route);
-      assert.equal($(a).text().trim(),'Windows 桌面版 (alpha版)');
+      assert.equal($(a).text().trim(),'Windows 桌面版（敬请期待）');
     }
     if(!href.startsWith(base)||href.startsWith('//'))continue;
     const pathname=decodeURI(url.pathname.slice(base.length));
@@ -59,7 +59,7 @@ for(const [section,label] of Object.entries({guide:'快速上手',config:'配置
 const desktop=load(await fs.readFile(root+'/guide/desktop.html','utf8'));
 assert.equal(desktop('.VPSidebar, .VPDocAside, .VPDocFooter .pager-link, .VPNavBarMenuLink.active').length,0,'Standalone desktop page layout');
 assert.equal(desktop('.fp-docs-context a[href="'+base+'guide/"]').length,0,'Standalone desktop page breadcrumb');
-assert(desktop('.vp-doc h1').next('.warning').text().includes('可能存在较多问题'),'Desktop notice before other content');
+assert(desktop('.vp-doc h1').next('.tip').text().includes('敬请期待'),'Desktop notice before other content');
 assert.equal(records.find(page=>page.route===desktopRoute)?.indexable,false,'Desktop page indexing');
 for(const filename of ['sitemap.xml','llms.txt','llms-full.txt']){
   assert(!(await fs.readFile(root+'/'+filename,'utf8')).includes(origin+desktopRoute),'Desktop page listing: '+filename);

@@ -6,7 +6,7 @@ keywords: 会课阅卷,会课,待阅答卷,自动提交分数,AI批改助手
 
 # 会课阅卷
 
-AI 批改助手支持[会课阅卷](https://t.willclass.com/)中有可编辑给分栏的待阅答卷，可读取作答图片并按小题填分。请安装 1.21.43.2 或更新版本。[安装说明](/guide/installation)
+AI 批改助手支持[会课阅卷](https://t.willclass.com/)中有可编辑给分栏的待阅答卷，可读取作答图片并按小题填分。请安装当前稳定版。[安装说明](/guide/installation)
 
 ## 开始阅卷
 

@@ -6,7 +6,7 @@ keywords: Fuulea,Fuulea 阅卷,给分点,给分步长,试改,AI批改助手
 
 # Fuulea 阅卷
 
-AI 批改助手支持 Fuulea 的普通待阅答卷。稳定版需使用 1.21.46.0 或更新版本。使用预览版时，请更新到 1.21.43.39 或更新版本。[安装说明](/guide/installation)
+AI 批改助手支持 Fuulea 的普通待阅答卷。请使用当前稳定版。使用预览版时，请更新到当前预览版。[安装说明](/guide/installation)
 
 ## 开始阅卷
 
