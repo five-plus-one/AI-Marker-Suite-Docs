@@ -59,7 +59,13 @@ for(const [section,label] of Object.entries({guide:'快速上手',config:'配置
 const desktop=load(await fs.readFile(root+'/guide/desktop.html','utf8'));
 assert.equal(desktop('.VPSidebar, .VPDocAside, .VPDocFooter .pager-link, .VPNavBarMenuLink.active').length,0,'Standalone desktop page layout');
 assert.equal(desktop('.fp-docs-context a[href="'+base+'guide/"]').length,0,'Standalone desktop page breadcrumb');
-assert(desktop('.vp-doc h1').next('.tip').text().includes('敬请期待'),'Desktop notice before other content');
+assert.equal(desktop('.desktop-landing').length,1,'Desktop landing page');
+assert(desktop('.desktop-landing__status').text().includes('敬请期待'),'Desktop coming soon status');
+const alphaDownload=desktop('a[href="https://assets.kezhan.five-plus-one.com/desktop/ai-marker/windows-x64/stable/AI-Marker-Setup.exe"]');
+assert.equal(alphaDownload.length,1,'Desktop Alpha download link');
+assert(alphaDownload.text().includes('Alpha'),'Desktop Alpha download label');
+assert.equal(alphaDownload.attr('target'),'_blank','Desktop Alpha download target');
+assert(alphaDownload.attr('rel')?.split(/\s+/).includes('noopener'),'Desktop Alpha download rel');
 assert.equal(records.find(page=>page.route===desktopRoute)?.indexable,false,'Desktop page indexing');
 for(const filename of ['sitemap.xml','llms.txt','llms-full.txt']){
   assert(!(await fs.readFile(root+'/'+filename,'utf8')).includes(origin+desktopRoute),'Desktop page listing: '+filename);

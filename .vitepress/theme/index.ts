@@ -10,6 +10,7 @@ import {createDocumentationMotion} from '@fiveplusone/ui/app-surfaces'
 import HomeHero from './HomeHero.vue'
 import HomeSections from './HomeSections.vue'
 import SharedLayout from './SharedLayout.vue'
+import DesktopLanding from './DesktopLanding.vue'
 
 let clientInitDone = false
 let navScrollStateBound = false
@@ -52,6 +53,7 @@ export default {
     app.component('Card', Card)
     app.component('HomeHero', HomeHero)
     app.component('HomeSections', HomeSections)
+    app.component('DesktopLanding', DesktopLanding)
   },
   setup() {
     if (typeof window === 'undefined') return
