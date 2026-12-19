@@ -6,7 +6,7 @@ keywords: 小闲 AI 网上阅卷,AI批改助手,联考,答题卡识别,评分标
 
 # 小闲 AI 网上阅卷
 
-AI 批改助手适用于小闲 AI 网上阅卷的普通单题、单份答卷键盘给分。联考答题卡请使用 1.21.34.1 或更新的[稳定版脚本](https://auto-update.aimarking.five-plus-one.com/ota/ai_marker.user.js)，首次使用先试改核对。
+AI 批改助手适用于小闲 AI 网上阅卷的普通单题、单份答卷键盘给分。联考答题卡请使用当前[稳定版脚本](https://auto-update.aimarking.five-plus-one.com/ota/ai_marker.user.js)，首次使用先试改核对。
 
 ## 开始使用
 

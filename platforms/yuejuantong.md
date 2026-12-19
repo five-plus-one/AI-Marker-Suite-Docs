@@ -6,7 +6,7 @@ keywords: 悦卷通,www.yuejuantong.com,试改,键盘打分,分小题评分
 
 # 悦卷通
 
-悦卷通（`www.yuejuantong.com`）支持按题阅卷和分小题评分。正式版请使用 1.21.28.0 或更新版本。
+悦卷通（`www.yuejuantong.com`）支持按题阅卷和分小题评分。请使用当前稳定版。
 
 ## 开始批改
 
