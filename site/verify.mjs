@@ -61,9 +61,10 @@ assert.equal(desktop('.VPSidebar, .VPDocAside, .VPDocFooter .pager-link, .VPNavB
 assert.equal(desktop('.fp-docs-context a[href="'+base+'guide/"]').length,0,'Standalone desktop page breadcrumb');
 assert.equal(desktop('.desktop-landing').length,1,'Desktop landing page');
 assert(desktop('.desktop-landing__status').text().includes('敬请期待'),'Desktop coming soon status');
-const alphaDownload=desktop('a[href="https://assets.kezhan.five-plus-one.com/desktop/ai-marker/windows-x64/stable/AI-Marker-Setup.exe"]');
+const alphaDownload=desktop('.desktop-landing__actions a.desktop-landing__button--primary');
 assert.equal(alphaDownload.length,1,'Desktop Alpha download link');
-assert(alphaDownload.text().includes('Alpha'),'Desktop Alpha download label');
+assert.equal(alphaDownload.attr('href'),'https://assets.kezhan.five-plus-one.com/desktop/ai-marker/windows-x64/stable/AI-Marker-Setup.zip','Windows installer ZIP');
+assert.match(alphaDownload.text(),/Alpha.*ZIP/,'Desktop Alpha download label');
 assert.equal(alphaDownload.attr('target'),'_blank','Desktop Alpha download target');
 assert(alphaDownload.attr('rel')?.split(/\s+/).includes('noopener'),'Desktop Alpha download rel');
 assert.equal(records.find(page=>page.route===desktopRoute)?.indexable,false,'Desktop page indexing');
