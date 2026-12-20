@@ -29,7 +29,7 @@ const alphaDownload = 'https://assets.kezhan.five-plus-one.com/desktop/ai-marker
           <a class="desktop-landing__button desktop-landing__button--primary" :href="alphaDownload" target="_blank" rel="noopener noreferrer">下载 Windows Alpha 版（ZIP）</a>
           <a class="desktop-landing__button" :href="withBase('/guide/installation')">使用浏览器脚本</a>
         </div>
-        <p class="desktop-landing__alpha-note">解压后运行安装程序，联网完成安装。建议先用测试答卷体验。</p>
+        <p class="desktop-landing__alpha-note">下载内容为 ZIP 压缩包。解压后运行安装程序，联网完成安装。建议先用测试答卷体验。</p>
       </div>
 
       <div class="desktop-landing__stage" aria-label="桌面版阅卷工作台预览">

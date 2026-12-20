@@ -65,6 +65,7 @@ const alphaDownload=desktop('.desktop-landing__actions a.desktop-landing__button
 assert.equal(alphaDownload.length,1,'Desktop Alpha download link');
 assert.equal(alphaDownload.attr('href'),'https://assets.kezhan.five-plus-one.com/desktop/ai-marker/windows-x64/stable/AI-Marker-Setup.zip','Windows installer ZIP');
 assert.match(alphaDownload.text(),/Alpha.*ZIP/,'Desktop Alpha download label');
+assert.match(desktop('.desktop-landing__alpha-note').text(),/下载内容为 ZIP 压缩包/,'Desktop ZIP guidance');
 assert.equal(alphaDownload.attr('target'),'_blank','Desktop Alpha download target');
 assert(alphaDownload.attr('rel')?.split(/\s+/).includes('noopener'),'Desktop Alpha download rel');
 assert.equal(records.find(page=>page.route===desktopRoute)?.indexable,false,'Desktop page indexing');
