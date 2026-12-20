@@ -60,6 +60,11 @@ const desktop=load(await fs.readFile(root+'/guide/desktop.html','utf8'));
 assert.equal(desktop('.VPSidebar, .VPDocAside, .VPDocFooter .pager-link, .VPNavBarMenuLink.active').length,0,'Standalone desktop page layout');
 assert.equal(desktop('.fp-docs-context a[href="'+base+'guide/"]').length,0,'Standalone desktop page breadcrumb');
 assert(desktop('.vp-doc h1').next('.warning').text().includes('可能存在较多问题'),'Desktop notice before other content');
+const alphaDownload=desktop('.vp-doc a[href*="/desktop/ai-marker/"]');
+assert.equal(alphaDownload.length,1,'Desktop Alpha download link');
+assert.equal(alphaDownload.attr('href'),'https://assets.kezhan.five-plus-one.com/desktop/ai-marker/windows-x64/stable/AI-Marker-Setup.zip','Windows installer ZIP');
+assert.match(alphaDownload.text(),/Alpha.*ZIP/,'Desktop Alpha download label');
+assert.match(desktop('.vp-doc').text(),/下载内容为 ZIP 压缩包/,'Desktop ZIP guidance');
 assert.equal(records.find(page=>page.route===desktopRoute)?.indexable,false,'Desktop page indexing');
 for(const filename of ['sitemap.xml','llms.txt','llms-full.txt']){
   assert(!(await fs.readFile(root+'/'+filename,'utf8')).includes(origin+desktopRoute),'Desktop page listing: '+filename);

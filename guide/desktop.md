@@ -19,7 +19,7 @@ search: false
 
 ## 安装与更新
 
-1. [下载 Windows 桌面版 (alpha版)](https://assets.kezhan.five-plus-one.com/desktop/ai-marker/windows-x64/stable/AI-Marker-Setup.exe)，选择安装范围和目录。
+1. [下载 Windows Alpha 版（ZIP）](https://assets.kezhan.five-plus-one.com/desktop/ai-marker/windows-x64/stable/AI-Marker-Setup.zip)。下载内容为 ZIP 压缩包，解压后运行安装程序，选择安装范围和目录，联网完成安装。
 2. 首次安装时，如果安装程序提示需要 Microsoft Edge WebView2，请按提示完成后继续安装。
 3. 打开 AI 批改助手，登录五加一账号。已经安装的用户可在应用设置中检查更新。
 
