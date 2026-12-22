@@ -74,7 +74,7 @@ keywords: AI批改助手,阅卷平台,平台入口,使用指南,键盘给分,分
 | [百分智考试服务](/platforms/bfzks) | www.bfzks.com | 普通键盘阅卷、按题给分与保存核对 |
 | [教学质量监测管理系统](/platforms/dcesa) | dcesa.cn | 区级正评、给分板给分与同题续批 |
 | [启光优测](/platforms/qiguang) | 学校阅卷地址 | 单份答卷的键盘给分 |
-| [诊学网](/platforms/zhenxue) | 学校门户 → 统考阅卷 | 统考阅卷与单份键盘给分 |
+| [诊学网](/platforms/zhenxue) | 学校门户 → 统考阅卷或校内阅卷 | 统考键盘给分、校内单阅和批量阅卷 |
 | [焦作精准教学](/platforms/jzsmartedu) | jzsmartedu.cn → 精准教学 | 普通单评与评分板或键盘给分 |
 | [东台智慧测评](/platforms/dongtai) | smartedu.mydongtai.cn | 单份按题阅卷、评分板和键盘打分 |
 | [浙江省 Z20 联盟](/platforms/z20esu) | z20esu.com 及各子域名 | 正评试卷、总分给分、已评进度核对 |
