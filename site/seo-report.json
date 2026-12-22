@@ -1298,8 +1298,8 @@
         "alternateName": "AI-Marker-Suite",
         "url": "https://aimarking.five-plus-one.com/",
         "description": "AI 批改助手的开源浏览器脚本支持 74 个阅卷平台，可识别手写作答、按评分标准给分、使用双评仲裁并导出评阅历史。",
-        "softwareVersion": "1.21.75.1",
-        "datePublished": "2026-12-19",
+        "softwareVersion": "1.21.77.0",
+        "datePublished": "2026-12-22",
         "downloadUrl": "https://auto-update.aimarking.five-plus-one.com/ota/ai_marker.user.js",
         "featureList": [
           "手写答案识别与按标准评分",
@@ -5086,8 +5086,8 @@
   },
   {
     "route": "/platforms/zhenxue",
-    "title": "诊学网统考阅卷使用说明 | AI 批改助手",
-    "description": "诊学网使用指南：统考阅卷与单份键盘给分。查看平台入口、批改设置、操作要求与常见问题。",
+    "title": "诊学网统考与校内阅卷指南 | AI 批改助手",
+    "description": "在诊学网使用 AI 批改助手进行统考阅卷和校内阅卷。了解单份键盘给分、批量阅卷和提交核对。",
     "canonical": "https://aimarking.five-plus-one.com/platforms/zhenxue",
     "indexable": true,
     "schemas": [
@@ -5100,8 +5100,8 @@
         "@type": "WebPage",
         "@id": "https://aimarking.five-plus-one.com/platforms/zhenxue#page",
         "url": "https://aimarking.five-plus-one.com/platforms/zhenxue",
-        "name": "诊学网统考阅卷使用说明 | AI 批改助手",
-        "description": "诊学网使用指南：统考阅卷与单份键盘给分。查看平台入口、批改设置、操作要求与常见问题。",
+        "name": "诊学网统考与校内阅卷指南 | AI 批改助手",
+        "description": "在诊学网使用 AI 批改助手进行统考阅卷和校内阅卷。了解单份键盘给分、批量阅卷和提交核对。",
         "inLanguage": "zh-CN",
         "isPartOf": {
           "@id": "https://aimarking.five-plus-one.com/#website"
