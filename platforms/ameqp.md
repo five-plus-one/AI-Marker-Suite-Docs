@@ -1,20 +1,21 @@
 ---
 title: AMEQP网上评卷适配 — AI 批改助手
-description: AMEQP网上评卷使用指南：单题或多评分项批改与提交核对。查看平台入口、批改设置、操作要求与常见问题。
+description: AMEQP 网上评卷使用指南，涵盖大写与小写阅卷入口、单题和多评分项批改，以及助手按钮未出现时的排查方法。
 keywords: AMEQP网上评卷,AI批改助手,阅卷平台,使用指南,答题卡识别,评分标准,试改
 ---
 
 # AMEQP网上评卷
 
-AMEQP网上评卷支持使用 AI 批改助手进行阅卷，常见于内网裸 IP 部署的 ASP.NET WebForms 阅卷系统。
+在 AMEQP 网上评卷中打开待阅答卷后，可以使用 AI 批改助手识别作答、填写分数和连续批改。
 
 ## 支持的页面
 
-- `*://*/AMEQP/Webroot/mar/*` — AMEQP 网上评卷系统（阅卷在弹出窗口 `mar_mark.aspx` 中进行）
+从学校提供的地址登录后，选择阅卷任务并打开一份待阅答卷。助手按钮会出现在弹出的阅卷窗口（`mar_mark.aspx`）。阅卷窗口支持以下两种路径：
 
-::: tip 内网部署说明
-AMEQP 平台通常部署在单位内网，访问地址为裸 IP + 端口（如 `http://192.168.x.x/AMEQP/...`），域名不固定。脚本通过**路径特征 + DOM 五特征**联合识别平台，不依赖固定域名。
-:::
+- `/AMEQP/Webroot/mar/`
+- `/ameqp/Webroot/mar/`
+
+不同学校可使用各自的 IP 地址或域名。小写 `/ameqp/` 的阅卷入口需要 **1.21.43.3 或更新的稳定版**。[安装或更新稳定版](https://auto-update.aimarking.five-plus-one.com/ota/ai_marker.user.js)
 
 ## 技术特点
 
@@ -86,15 +87,9 @@ AMEQP 支持一道大题拆成多个评分单元（多小题），脚本会按 `
 
 ### 脚本没有在页面上激活
 
-1. 确认地址栏路径包含 `/AMEQP/Webroot/mar/`
-2. 确认已进入阅卷弹出窗口（`mar_mark.aspx`）
-3. 脚本要求页面同时具备以下 5 个 DOM 特征才会激活（防止内网多系统串台）：
-   - `#Mark_main`
-   - `img.ansImg`
-   - `input.mark_tbx[maxsco]`
-   - `input#btn_submit.mark_btn`
-   - `#queSco_all`
-4. 刷新页面后检查控制台日志是否有 `[AMEQP]` 开头的输出
+1. 在弹出的阅卷窗口确认地址栏路径为 `/AMEQP/Webroot/mar/` 或 `/ameqp/Webroot/mar/` 开头，并等待作答图片和分数框显示。
+2. 在该窗口打开篡改猴菜单，确认 AI 批改助手已启用。小写入口请核对稳定版版本号，更新后重新打开阅卷窗口。扩展权限设置见[油猴脚本安装指南](/guide/userscript-install)。
+3. 如果助手按钮仍未出现，反馈阅卷窗口地址中 `?` 之前的部分、助手版本和浏览器名称。
 
 ### 分数填了但提示"没给分"
 
