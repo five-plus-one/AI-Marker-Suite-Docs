@@ -1,3 +1,5 @@
+import {compareVersions} from './release-model.mjs';
+
 const ota = 'https://aimarking.five-plus-one.com/ota/';
 const sources = {
   stable: ota + 'manifest.json',
@@ -31,7 +33,14 @@ async function fetchReleaseManifest(channel, source) {
 export async function refreshReleaseSnapshot(snapshot, onFallback) {
   const channels = await Promise.all(Object.entries(sources).map(async ([channel, source]) => {
     try {
-      return [channel, await fetchReleaseManifest(channel, source)];
+      const manifest = await fetchReleaseManifest(channel, source);
+      const previous = snapshot[channel]?.version;
+      const comparison = previous ? compareVersions(manifest.version, previous) : 1;
+      const build = version => Number(version?.match(/-preview\.(\d+)$/)?.[1] || 0);
+      if (comparison < 0 || (comparison === 0 && build(manifest.version) < build(previous))) {
+        throw new Error('OTA version is older than the saved release');
+      }
+      return [channel, manifest];
     } catch (error) {
       if (!snapshot[channel]?.changelog) throw error;
       onFallback?.(channel, error);

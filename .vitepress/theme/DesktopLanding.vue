@@ -17,12 +17,11 @@ const alphaDownload = 'https://assets.kezhan.five-plus-one.com/desktop/ai-marker
         <p class="desktop-landing__eyebrow">Windows desktop</p>
         <div class="desktop-landing__status" aria-label="桌面版状态">
           <span class="desktop-landing__status-pill">Alpha 版可体验</span>
-          <span class="desktop-landing__status-text">正式版敬请期待</span>
         </div>
         <h1 id="desktop-landing-title">AI 批改助手<span>桌面版</span></h1>
         <p class="desktop-landing__subtitle">把阅卷工作，放到桌面上。</p>
         <p class="desktop-landing__description">
-          桌面版正在准备中。先下载 Alpha 版，体验更完整的阅卷工作流。正式版发布信息会在这里更新。
+          下载 Windows Alpha 版，在桌面工作台中试用阅卷流程。
         </p>
 
         <div class="desktop-landing__actions">

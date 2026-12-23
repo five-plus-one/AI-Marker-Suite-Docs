@@ -80,3 +80,14 @@ test('Fuulea and Congyi notes follow their stable release',()=>{
  assert.equal(items(models.stable).length,3);
  assert.deepEqual(items(models.preview),['保留独立的预览更新。']);
 });
+
+test('published patch releases have separate current and historical entries',()=>{
+ const stable={version:'1.21.77.3',changelog:{'1.21.77.1':['【修复】云端方案']}};
+ const preview={version:'1.21.77.1-preview.10',changelog:stable.changelog};
+ const models=createReleaseModels({stable,preview});
+ assert(models.stable.anchors.includes('release-stable-1-21-77-3'));
+ assert.equal(models.stable.history[0].version,'1.21.77.2');
+ assert.match(models.stable.history[0].items[0],/AI 识别/);
+ assert.deepEqual(items(models.preview),[]);
+ assert.deepEqual(Object.keys(stable.changelog),['1.21.77.1']);
+});

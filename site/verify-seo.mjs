@@ -7,6 +7,8 @@ import {load} from 'cheerio';
 const root=path.resolve('.vitepress/dist'),report=JSON.parse(await fs.readFile('site/seo-report.json','utf8')),seen=new Set();
 const sitemap=load(await fs.readFile(root+'/sitemap.xml','utf8'),{xmlMode:true});const sitemapUrls=new Set(sitemap('loc').map((_,el)=>sitemap(el).text()).get());
 assert(report.length>=61,'Every generated page has an SEO record');
+assert.equal(sitemap('loc').length,sitemapUrls.size,'Canonical sitemap URLs are unique');
+assert.deepEqual([...sitemapUrls].sort(),report.filter(page=>page.indexable).map(page=>page.canonical).sort(),'Sitemap lists exactly the indexable canonical pages');
 for(const page of report){const file=path.join(root,page.route==='/'?'index.html':page.route.endsWith('/')?page.route.slice(1)+'index.html':page.route.slice(1)+'.html');const $=load(await fs.readFile(file,'utf8'));
  assert.equal($('head > title').length,1);assert(!seen.has(page.title),'Unique title: '+page.route);seen.add(page.title);
  if(page.indexable)assert.equal($('h1').length,1,'Single primary heading: '+page.route);assert.equal($('html').attr('lang'),'zh-CN');
