@@ -92,3 +92,5 @@ keywords: AI批改助手,快速上手,五加一账号,API密钥,批改工作流,
 - [AI 接口配置](../config/api-setup) — 了解更多 AI 服务商配置选项
 - [评分规则](../config/rubric) — 学习如何编写高质量的评分标准
 - [预设方案管理](../config/presets) — 为不同题目保存不同配置
+
+试改时如未看到助手入口、识别失败或未能确认保存，请按[故障排除](/guide/troubleshooting)核对后再继续。

@@ -20,7 +20,7 @@ for(const page of records){
     if(url.origin===origin&&(route===desktopHref||route===desktopRoute)&&!href.startsWith('#')){
       const group=$(a).closest('.VPNavBarMenuGroup, .VPNavScreenMenuGroup');
       assert.equal(group.find('button').first().text().trim(),'更多','Desktop link belongs to 更多: '+page.route);
-      assert.equal($(a).text().trim(),'Windows 桌面版（敬请期待）');
+      assert.equal($(a).text().trim(),'Windows 桌面版 Alpha');
     }
     if(!href.startsWith(base)||href.startsWith('//'))continue;
     const pathname=decodeURI(url.pathname.slice(base.length));
@@ -60,7 +60,7 @@ const desktop=load(await fs.readFile(root+'/guide/desktop.html','utf8'));
 assert.equal(desktop('.VPSidebar, .VPDocAside, .VPDocFooter .pager-link, .VPNavBarMenuLink.active').length,0,'Standalone desktop page layout');
 assert.equal(desktop('.fp-docs-context a[href="'+base+'guide/"]').length,0,'Standalone desktop page breadcrumb');
 assert.equal(desktop('.desktop-landing').length,1,'Desktop landing page');
-assert(desktop('.desktop-landing__status').text().includes('敬请期待'),'Desktop coming soon status');
+assert(desktop('.desktop-landing__status').text().includes('Alpha 版可体验'),'Desktop Alpha status');
 const alphaDownload=desktop('.desktop-landing__actions a.desktop-landing__button--primary');
 assert.equal(alphaDownload.length,1,'Desktop Alpha download link');
 assert.equal(alphaDownload.attr('href'),'https://assets.kezhan.five-plus-one.com/desktop/ai-marker/windows-x64/stable/AI-Marker-Setup.zip','Windows installer ZIP');

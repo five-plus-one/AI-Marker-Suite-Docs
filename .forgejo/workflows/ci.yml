@@ -6,13 +6,32 @@ on:
     branches: [docs-dev, main]
     types: [opened, synchronize, reopened, edited]
   workflow_dispatch:
+  schedule:
+    - cron: "37 */4 * * *"
 concurrency:
   group: marker-docs-${{ github.event.pull_request.number || github.ref }}
   cancel-in-progress: false
 env:
   CI: 'true'
 jobs:
+  release-check:
+    if: ${{ github.event_name == 'schedule' && github.ref == 'refs/heads/main' }}
+    runs-on: linux-amd64
+    container:
+      image: aimarker-ci:20261115
+    outputs:
+      changed: ${{ steps.versions.outputs.changed }}
+    steps:
+      - name: Checkout release checker
+        uses: https://data.forgejo.org/actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - name: Compare published documentation and OTA versions
+        id: versions
+        run: node site/verify-live-release.mjs --detect
   build:
+    needs: release-check
+    if: ${{ always() && !cancelled() && ((github.event_name != 'schedule' && needs.release-check.result == 'skipped') || needs.release-check.outputs.changed == 'true') }}
     runs-on: linux-amd64
     container:
       image: aimarker-ci:20261115
@@ -55,7 +74,7 @@ jobs:
           if-no-files-found: error
   deploy:
     needs: build
-    if: ${{ (github.event_name == 'push' || github.event_name == 'workflow_dispatch') && github.ref == 'refs/heads/main' }}
+    if: ${{ (github.event_name == 'push' || github.event_name == 'workflow_dispatch' || github.event_name == 'schedule') && github.ref == 'refs/heads/main' }}
     runs-on: linux-amd64
     container:
       image: aimarker-ci:20261115
@@ -76,6 +95,8 @@ jobs:
           FORGEJO_TOKEN: ${{ github.token }}
           MARKER_DEPLOY_URL: ${{ secrets.MARKER_DEPLOY_URL }}
           MARKER_DEPLOY_TOKEN: ${{ secrets.MARKER_DEPLOY_TOKEN }}
+      - name: Verify the published pages and OTA channels
+        run: node site/verify-live-release.mjs
       - name: Notify search engines
         run: node scripts/submit-indexnow.cjs
         continue-on-error: true

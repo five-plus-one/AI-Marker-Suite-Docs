@@ -84,3 +84,11 @@ if (fs.existsSync(path.join(__dirname,'browser-ready.cjs'))) {
     assert.equal(patchReadiness(result),result);
   });
 }
+
+test('scheduled delivery is limited to the documentation repository main branch',()=>{
+  const context={eventName:'schedule',name:'AI-Marker-Suite-Docs',ref:'refs/heads/main'};
+  assert(C.trustedBranch(context,'docs'));
+  assert(!C.trustedBranch({...context,ref:'refs/heads/docs-dev'},'docs'));
+  assert(!C.trustedBranch({...context,name:'AI-Marker-Suite'},'docs'));
+  assert(!C.trustedBranch({...context,ref:'refs/heads/stable'},'stable'));
+});
