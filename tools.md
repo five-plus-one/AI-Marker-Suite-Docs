@@ -63,3 +63,7 @@ onMounted(() => {
 - `aimarking.five-plus-one.com/tools`
 - `five-plus-one.github.io/AI-Marker-Suite-Docs/tools`
 :::
+
+## 管理云端阅卷方案
+
+在[阅卷方案工具](https://tools.aimarking.five-plus-one.com/#presets)中查看和编辑已保存的云端方案，也可把方案发送到阅卷页。回到阅卷页核对名称并确认接收。[云端方案操作步骤](/config/presets#使用云端方案)

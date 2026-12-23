@@ -31,7 +31,9 @@ function targetFor(ctx) {
   return ctx.name === 'AI-Marker-Suite-Docs' ? 'docs' : (['dev','preview','stable'].includes(branch) ? branch : 'dev');
 }
 function trustedBranch(ctx, target) {
-  return ['push','workflow_dispatch'].includes(ctx.eventName) &&
+  const deliveryEvent = ['push','workflow_dispatch'].includes(ctx.eventName) ||
+    (target === 'docs' && ctx.name === 'AI-Marker-Suite-Docs' && ctx.eventName === 'schedule');
+  return deliveryEvent &&
     ctx.ref === 'refs/heads/' + (target === 'docs' ? 'main' : target) &&
     ['dev','preview','stable','docs'].includes(target);
 }

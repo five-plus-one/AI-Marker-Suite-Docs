@@ -23,6 +23,9 @@ export async function buildDiscovery({out,base,seo}){
   const absolute=href=>{const url=new URL(href,origin+base+page.route.slice(1));if(url.origin===origin&&base!=='/'&&url.pathname.startsWith(base))url.pathname='/'+url.pathname.slice(base.length);return url.href};
   content.find('a[href]').each((_,el)=>{const href=$(el).attr('href');if(!href.startsWith('#'))$(el).append(' ('+absolute(href)+')')});
   content.find('img[alt]').each((_,el)=>{$(el).replaceWith('\n图片：'+$(el).attr('alt')+' ('+absolute($(el).attr('src'))+')\n')});
+  content.find('tr').each((_,row)=>{
+   $(row).children('th,td').each((index,cell)=>{if(index)$(cell).prepend(' | ')});
+  });
   content.find('h1,h2,h3,h4,p,li,tr,pre,summary,figcaption').each((_,el)=>{$(el).prepend('\n').append('\n')});
   const text=content.text().replace(/[\u200b-\u200d]/g,'').split('\n').map(s=>s.replace(/[ \t]+/g,' ').trim()).filter(Boolean).join('\n');
   full.push(`## ${page.title}`,`来源：${page.canonical}`,'',text,'');

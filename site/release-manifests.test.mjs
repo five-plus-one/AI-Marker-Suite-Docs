@@ -58,3 +58,12 @@ test('a failed or malformed channel keeps its snapshot while the other channel u
   assert.equal(notes.preview.version, preview.version);
   assert.equal(fallback.mock.calls[1].arguments[0], 'stable');
 });
+
+test('an older preview build cannot overwrite the saved release', async t => {
+  const current={...preview,version:'1.21.46.0-preview.9'};
+  t.mock.method(globalThis,'fetch',async url=>Response.json(url.includes('/preview/')?preview:stable));
+  const fallback=t.mock.fn();
+  const notes=await refreshReleaseSnapshot({...snapshot,preview:current},fallback);
+  assert.equal(notes.preview,current);
+  assert.match(fallback.mock.calls[0].arguments[1].message,/older/);
+});

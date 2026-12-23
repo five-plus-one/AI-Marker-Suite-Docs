@@ -4,7 +4,7 @@
 
 `docs-dev` 与 `main` 的 push、目标为这两个分支的 PR、手动运行都会分别使用 `BASE_URL=/` 和 `BASE_URL=/AI-Marker-Suite-Docs/` 构建。每个构建运行 `npm ci`、`npm run build`、`npm run check`、`npm run check:http`，保留 release-model 单元测试、链接、历史锚点、SEO、内容发现及 HTTP 门禁。两种路径的 artifact 分别为 docs-root 与 docs-pages，保留 7 天。
 
-仅 main 分支的 push / workflow_dispatch 可以部署，且要等两种路径的全部检查通过。docs-dev 和 PR 只验证和保存产物。发布任务只下载 docs-root，使用仓库 secret `MARKER_DEPLOY_URL` 与 `MARKER_DEPLOY_TOKEN`，发送 HTTPS `POST /deploy?target=docs&commit=<40位SHA>`，Bearer 认证，gzip 二进制 body。包根目录是站点文件与 `.delivery.json`，包括 repository、commit、target、version、build；客户端验证摘要和身份，并在发送前核对 main HEAD。接收端再次核对当前 HEAD、去除身份文件并持久化 manifest 回执。
+main 分支的 push、workflow_dispatch 和发现 OTA 版本更新的定时任务可以部署，且要等两种路径的全部检查通过。站点发布后核对两条 OTA 渠道、首页及更新日志。docs-dev 和 PR 只验证和保存产物。发布任务只下载 docs-root，使用仓库 secret `MARKER_DEPLOY_URL` 与 `MARKER_DEPLOY_TOKEN`，发送 HTTPS `POST /deploy?target=docs&commit=<40位SHA>`，Bearer 认证，gzip 二进制 body。包根目录是站点文件与 `.delivery.json`，包括 repository、commit、target、version、build；客户端验证摘要和身份，并在发送前核对 main HEAD。接收端再次核对当前 HEAD、去除身份文件并持久化 manifest 回执。
 
 部署回执 artifact 保留 30 天，成功发布后通知 IndexNow；通知失败单独记录，不影响已完成的站点发布。选定分支和 GitHub 发布展示由服务器私有同步程序维护。根路径与历史子路径兼容检查始终保留。
 

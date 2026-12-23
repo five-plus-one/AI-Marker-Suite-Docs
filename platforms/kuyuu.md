@@ -1,87 +1,41 @@
 ---
-title: 酷鱼网适配 — AI 批改助手
-description: 酷鱼网使用指南：答题卡识别、键盘给分与分数确认。查看平台入口、批改设置、操作要求与常见问题。
-keywords: 酷鱼网,AI批改助手,阅卷平台,使用指南,答题卡识别,评分标准,试改
+title: 酷鱼网阅卷指南 — AI 批改助手
+description: 在酷鱼网评阅页选择键盘打分，核对题号、满分和答卷。先试改一份，再核对分数确认、提交和换卷。
 ---
 
 # 酷鱼网
 
-## 平台简介
+AI 批改助手支持酷鱼网网页评阅。登录[酷鱼网](https://www.kuyuu.cn/)，进入当前考试、题目和评阅页面。开始前确认答题卡已显示，评分面板中的题号和满分与本题方案一致。
 
-酷鱼网是一个在线阅卷平台，使用 jQuery 传统页面 + `ems-imageview` 图片查看插件，答题卡渲染在 Canvas 上。
+<span id="平台简介" class="fp-anchor-alias" aria-hidden="true"></span>
 
-- **阅卷地址**: `https://www.kuyuu.cn`
-- **评阅页面**: `/read/read?schoolid=..&examgroup=..&examid=..&groupid=..&itemid=N`
+<span id="技术特点" class="fp-anchor-alias" aria-hidden="true"></span>
 
-## 技术特点
+<span id="使用方法" class="fp-anchor-alias" aria-hidden="true"></span>
 
-- **前端框架**: jQuery（无 Vue / React）
-- **图片渲染**: Canvas（`canvas.ems-iv-img`，由 ems-imageview 插件绘制）
-- **分数输入**: 输入框（键模式）+ 满分/零分快捷按钮 + 0~15 分数按钮（鼠标模式）
-- **分数提交**: 点击「提交」按钮（`a[btntype="submit"]`）
-- **打分模式**: 键（键盘输入）/ 鼠（点击分数按钮）/ 批（标注模式）三种
-- **特殊功能**: 分数确认开关、问题卷标记、回评列表、满分/零分一键
+<span id="_1-安装脚本" class="fp-anchor-alias" aria-hidden="true"></span>
 
-## 使用方法
+<span id="_2-打开评阅页面" class="fp-anchor-alias" aria-hidden="true"></span>
 
-### 1. 安装脚本
+<span id="_3-使用-ai-批改" class="fp-anchor-alias" aria-hidden="true"></span>
 
-安装 AI 批改助手最新版本。
+<span id="图片获取" class="fp-anchor-alias" aria-hidden="true"></span>
 
-### 2. 打开评阅页面
+<span id="满分提取" class="fp-anchor-alias" aria-hidden="true"></span>
 
-登录酷鱼网平台，进入评阅页面（URL 含 `/read/read`）。页面结构如下：
+<span id="适配器信息" class="fp-anchor-alias" aria-hidden="true"></span>
 
-- **中央**: 答题卡 Canvas（可缩放、拖动、标注）
-- **右侧**: 评分面板（`#scorePanel`），含题号、满分、分数输入框和提交按钮
-- **底部**: 提交 / 满分 / 零分 / 问题卷 / 回评按钮
+## 试改一份
 
-### 3. 使用 AI 批改
+1. 在原站评分面板选择「键」打分，核对满分与给分间隔。
+2. 打开批改配置，填写参考答案和评卷标准，选择[试改模式](/modes/trial)。
+3. 点击「AI 批改」，对照原卷检查识别结果、评分依据和得分。核对原站给分框后确认提交。
+4. 平台出现「分数确认」弹窗时，查看是否已确认。提交后检查下一份答卷是否加载，确认换卷后再继续。
 
-1. 脚本会自动检测评阅页面，显示 AI 批改按钮
-2. 点击按钮开始 AI 批改
-3. AI 会自动识别答题卡图片、评分
-4. 确认后脚本填入分数并点击「提交」
-
-::: tip 打分模式
-填分前脚本会自动确保「键」模式激活（`a[scoretype="key"]`），保证分数写入输入框而不是点分数按钮。
-:::
-
-## 图片获取
-
-酷鱼网的答题卡绘制在 `<canvas class="ems-iv-img">` 上。由于图片是跨域绘制，Canvas 处于 **tainted（污染）状态**，`toDataURL()` 无法导出。页面上也没有答题卡的 `<img>` 标签（只有 logo 和二维码）。
-
-实测确认：答题卡真身是**阿里云 OSS 图片**：
-
-```
-https://ky-metacut.oss-cn-hangzhou.aliyuncs.com/{年}/{月}/{考试ID}/{试卷号}/{N}.jpg
-```
-
-脚本的取图流程：
-
-1. **Performance 资源条目**: 从浏览器资源加载记录中提取 OSS 图片 URL
-2. **锁定当前卷**: 平台会预加载多份试卷（如 5580018~5580021），脚本从页脚 `#infoTasktype`（如「正常卷：5580018」）读取当前试卷号，与 OSS URL 中的试卷号匹配锁定（匹配不到时拒绝取图，避免批错卷）
-3. **GM_xmlhttpRequest 下载**: OSS 不允许跨域直接 fetch（无 CORS 头），脚本使用 `GM_xmlhttpRequest` 绕过限制下载图片，再转 base64 送 AI 识别
-
-## 满分提取
-
-满分从评分面板的 `td.first-td` 文本提取，格式如「18/20/21 (15分)」→ 满分 15。兜底方案为读取输入框 `scores` 属性（`,0,1,2,...,15,`）中的最大值。
-
-## 适配器信息
-
-| 项目 | 值 |
-|------|-----|
-| 适配器 ID | `kuyuu` |
-| 域名 | www.kuyuu.cn |
-| 页面检测 | URL 路径 `/read/read` + 评分面板 + Canvas |
-| 任务标识 | URL 参数 `examid` + `itemid` |
-| 图片策略 | Performance 条目 + 页脚 #infoTasktype 试卷号锁定 → GM 下载 |
-| 分数填入 | 键模式输入框，触发 input/change/blur/keyup 事件 |
+普通模式按倒计时等待提交，试改模式等教师确认。开始连续批改前，先完成一次提交与换卷核对。[批改模式](/modes/)
 
 ## 常见问题
 
-**Q: 图片导出失败怎么办？**
-A: 属正常现象（tainted canvas 不可导出）。脚本会自动改用 Performance 资源条目拿到图片 URL 后下载。若仍失败，请确认页面图片已加载完成。
-
-**Q: 提交后弹出确认框？**
-A: 评分面板的「分数确认」开关开启时，平台会弹确认框。脚本会自动点击确定，无需手动操作。
+- **图片读不到**：确认仍登录酷鱼网、当前答题卡已加载完整。图像可见但助手提示读取失败时，检查[站点权限和脚本的 XHR 设置](/guide/troubleshooting)。
+- **给分框没有变化**：确认当前使用「键」打分，分数在本题范围内，并符合原站给分间隔。
+- **弹窗未关闭或停在原卷**：先确认本卷是否已经收分、试卷是否已切换，再决定是否继续。反复出现时按[诊断包说明](/support#诊断包)反馈。

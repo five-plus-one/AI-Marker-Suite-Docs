@@ -11,6 +11,15 @@ const normalized=text=>text.normalize('NFKC').replace(/\s+/g,'');
 const releaseId=(channel,version)=>`release-${channel}-${version.replaceAll('.','-')}`;
 const categories=new Map([['新平台','新增平台'],['新功能','新增功能'],['优化','体验优化'],['修复','问题修复']]);
 // Match preview descriptions that were rewritten or rolled up on the stable channel.
+const stableReleaseNotes = {
+ '1.21.77.2': {date:'2026-12-23', items:[
+  '【修复】编辑评分资料时，粘贴图片后可以继续使用 AI 识别并插入文字和公式。',
+  '【修复】批改请求在收到结果前遇到可恢复的网络中断时，按重试设置继续处理。',
+ ]},
+ '1.21.77.3': {date:'2026-12-23', items:[
+  '【修复】正式更新渠道提供含图片识别和网络重试修复的浏览器脚本。',
+ ]},
+};
 const promotedPreviewNotes={
  '1.21.28':[
   '【新功能】导出诊断包，默认收集最近 2 小时的日志和阅卷记录，可自选时间并随包导出配置摘要',
@@ -52,7 +61,13 @@ function groupItems(records){
 }
 /** Compare release-note entries while preserving each channel's version and usage guidance. */
 export function createReleaseModels(notes,historicalAnchors=[]){
- const stable=notes.stable,preview=notes.preview;
+ const preview=notes.preview;
+ const stable={...notes.stable,changelog:{...notes.stable.changelog},changelogDates:{...notes.stable.changelogDates}};
+ for(const [version,note] of Object.entries(stableReleaseNotes)){
+  if(compareVersions(version,stable.version)>0 || Object.keys(stable.changelog).some(key=>compareVersions(key,version)===0))continue;
+  stable.changelog[version]=note.items;
+  stable.changelogDates[version]=note.date;
+ }
  const previewIsOlder=compareVersions(preview.version,stable.version)<0;
  const stableEntries=entries(stable).filter(([version])=>compareVersions(version,stable.version)<=0);
  const previewEntries=entries(preview);

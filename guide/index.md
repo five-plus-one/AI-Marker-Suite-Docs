@@ -36,3 +36,5 @@ keywords: AI批改助手,入门指南,安装教程,快速上手,常见问题,Tam
 ---
 
 **其他分区**：[配置](/config/) · [批改模式](/modes/) · [支持平台](/platforms/) · [进阶功能](/advanced/)
+
+遇到脚本不运行、图片无法读取或网络请求失败时，请打开[故障排除](/guide/troubleshooting)。
