@@ -96,7 +96,7 @@ keywords: AI批改助手,阅卷平台,平台入口,使用指南,键盘给分,分
 | [达美嘉](/platforms/dameijia) | 步学集团阅卷入口 | 普通单题给分与同题续批 |
 | [Fuulea 阅卷](/platforms/fuulea) | ftbz.fuulea.com | 普通待阅答卷、按给分点填分与同题续批 |
 | [从一教育](/platforms/congyi) | yue.cyeeedu.com | 单份阅卷逐项给分与多人模式逐份提交 |
-| [希沃魔方智慧考阅（晨计阅卷）](/platforms/chenji) | teacher.chenji100.com | 答卷切图识别、点击给分与提交换卷 |
+| [晨计阅卷（希沃魔方智慧考阅）](/platforms/chenji) | teacher.chenji100.com | 单份评阅与一屏批改多份的同屏批量阅卷 |
 
 找不到你的平台？请[联系作者](https://r-l.ink/contact)，提供平台名称和阅卷入口。开发者可参考[开发新适配器](/advanced/adapter-dev)。
 

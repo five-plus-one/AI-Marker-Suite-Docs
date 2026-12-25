@@ -1,5 +1,5 @@
 {
-  "base": "/",
+  "base": "/AI-Marker-Suite-Docs/",
   "historicalSources": 314,
   "historicalPaths": 62,
   "historicalAnchors": 791,
@@ -19,8 +19,8 @@
   ],
   "reachablePages": 105,
   "releaseNotes": {
-    "stable": 6,
-    "stableHistory": 158,
+    "stable": 3,
+    "stableHistory": 159,
     "previewAdditional": 0
   },
   "internalLinkErrors": [],
