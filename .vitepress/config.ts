@@ -356,7 +356,7 @@ export default defineConfig({
             { text: '达美嘉', link: '/platforms/dameijia' },
             { text: 'Fuulea 阅卷', link: '/platforms/fuulea' },
             { text: '从一教育', link: '/platforms/congyi' },
-            { text: '希沃魔方智慧考阅（晨计阅卷）', link: '/platforms/chenji' },
+            { text: '晨计阅卷（希沃魔方智慧考阅）', link: '/platforms/chenji' },
           ],
         },
       ],

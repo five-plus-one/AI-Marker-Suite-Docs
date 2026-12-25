@@ -76,7 +76,7 @@ export const platformNames = [
   "达美嘉",
   "Fuulea 阅卷",
   "从一教育",
-  "希沃魔方智慧考阅（晨计阅卷）"
+  "晨计阅卷（希沃魔方智慧考阅）"
 ];
 export const platformCount = platformNames.length;
 export const stableRelease = releases.stable;
