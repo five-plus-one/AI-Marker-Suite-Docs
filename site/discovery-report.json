@@ -17,11 +17,11 @@
       }
     }
   ],
-  "reachablePages": 102,
+  "reachablePages": 105,
   "releaseNotes": {
-    "stable": 6,
-    "stableHistory": 151,
-    "previewAdditional": 0
+    "stable": 1,
+    "stableHistory": 157,
+    "previewAdditional": 10
   },
   "internalLinkErrors": [],
   "discovery": [
