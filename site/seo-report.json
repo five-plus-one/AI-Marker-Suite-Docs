@@ -589,8 +589,8 @@
   },
   {
     "route": "/guide/desktop",
-    "title": "Windows 桌面版（敬请期待） | AI 批改助手",
-    "description": "AI 批改助手 Windows 桌面版正在准备中，当前提供 Alpha 版安装包供体验。",
+    "title": "Windows 桌面版 Alpha | AI 批改助手",
+    "description": "AI 批改助手 Windows 桌面版提供 Alpha 试用版、Windows ZIP 下载和解压安装指引。",
     "canonical": "https://aimarking.five-plus-one.com/guide/desktop",
     "indexable": false,
     "schemas": [],
@@ -793,6 +793,14 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "使用预设方案管理功能。详见 预设方案管理。简单来说：创建新方案，填写题目内容、标准答案、评分标准将方案绑定到对应题目的 URL之后打开该题目时会自动切换到对应方案"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "提示不是有效的单方案配置文件怎么办？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "请使用「方案 → 导出此方案」得到的 JSON 文件，在「方案 → 导入方案」中打开。全量配置备份在「数据 → 配置管理」中导入。诊断 ZIP 用于排查故障。若原电脑仍可打开助手，请从该电脑重新导出单个方案。方案管理"
             }
           },
           {
@@ -1154,6 +1162,55 @@
     ]
   },
   {
+    "route": "/guide/troubleshooting",
+    "title": "故障排除 | AI 批改助手",
+    "description": "排查 AI 批改助手按钮不显示、Tampermonkey 用户脚本及 XHR 权限、答卷取图失败、上海备用端点切换、图片识别失败和油猴存储卡住。",
+    "canonical": "https://aimarking.five-plus-one.com/guide/troubleshooting",
+    "indexable": true,
+    "schemas": [
+      "WebPage",
+      "BreadcrumbList"
+    ],
+    "schemaData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://aimarking.five-plus-one.com/guide/troubleshooting#page",
+        "url": "https://aimarking.five-plus-one.com/guide/troubleshooting",
+        "name": "故障排除 | AI 批改助手",
+        "description": "排查 AI 批改助手按钮不显示、Tampermonkey 用户脚本及 XHR 权限、答卷取图失败、上海备用端点切换、图片识别失败和油猴存储卡住。",
+        "inLanguage": "zh-CN",
+        "isPartOf": {
+          "@id": "https://aimarking.five-plus-one.com/#website"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "首页",
+            "item": "https://aimarking.five-plus-one.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "入门",
+            "item": "https://aimarking.five-plus-one.com/guide/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "故障排除",
+            "item": "https://aimarking.five-plus-one.com/guide/troubleshooting"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "route": "/guide/userscript-install",
     "title": "油猴脚本安装指南 — Tampermonkey 用户脚本通用教程 | AI 批改助手",
     "description": "在电脑的 Edge、Chrome 或 Android 平板的 Edge 中安装 Tampermonkey，开启允许用户脚本，安装脚本并在目标网页验证。",
@@ -1254,7 +1311,7 @@
   {
     "route": "/",
     "title": "AI 批改助手 — 让 AI 替你改卷",
-    "description": "AI 批改助手的开源浏览器脚本支持 74 个阅卷平台，可识别手写作答、按评分标准给分、使用双评仲裁并导出评阅历史。",
+    "description": "AI 批改助手的开源浏览器脚本支持 76 个阅卷平台，可识别手写作答、按评分标准给分、使用双评仲裁并导出评阅历史。",
     "canonical": "https://aimarking.five-plus-one.com/",
     "indexable": true,
     "schemas": [
@@ -1269,7 +1326,7 @@
         "@id": "https://aimarking.five-plus-one.com/#page",
         "url": "https://aimarking.five-plus-one.com/",
         "name": "AI 批改助手 — 让 AI 替你改卷",
-        "description": "AI 批改助手的开源浏览器脚本支持 74 个阅卷平台，可识别手写作答、按评分标准给分、使用双评仲裁并导出评阅历史。",
+        "description": "AI 批改助手的开源浏览器脚本支持 76 个阅卷平台，可识别手写作答、按评分标准给分、使用双评仲裁并导出评阅历史。",
         "inLanguage": "zh-CN",
         "isPartOf": {
           "@id": "https://aimarking.five-plus-one.com/#website"
@@ -1297,9 +1354,9 @@
         "name": "AI 批改助手",
         "alternateName": "AI-Marker-Suite",
         "url": "https://aimarking.five-plus-one.com/",
-        "description": "AI 批改助手的开源浏览器脚本支持 74 个阅卷平台，可识别手写作答、按评分标准给分、使用双评仲裁并导出评阅历史。",
-        "softwareVersion": "1.21.77.0",
-        "datePublished": "2026-12-22",
+        "description": "AI 批改助手的开源浏览器脚本支持 76 个阅卷平台，可识别手写作答、按评分标准给分、使用双评仲裁并导出评阅历史。",
+        "softwareVersion": "1.21.78.2",
+        "datePublished": "2026-12-23",
         "downloadUrl": "https://auto-update.aimarking.five-plus-one.com/ota/ai_marker.user.js",
         "featureList": [
           "手写答案识别与按标准评分",
@@ -1900,6 +1957,55 @@
             "position": 3,
             "name": "C30教育云",
             "item": "https://aimarking.five-plus-one.com/platforms/c30"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "route": "/platforms/chenji",
+    "title": "希沃魔方智慧考阅（晨计阅卷） | AI 批改助手",
+    "description": "希沃魔方智慧考阅（晨计阅卷）使用指南：通过 teacher.chenji100.com 阅卷页面自动识别答卷切图、满分与步长，点击给分并确认提交。",
+    "canonical": "https://aimarking.five-plus-one.com/platforms/chenji",
+    "indexable": true,
+    "schemas": [
+      "WebPage",
+      "BreadcrumbList"
+    ],
+    "schemaData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://aimarking.five-plus-one.com/platforms/chenji#page",
+        "url": "https://aimarking.five-plus-one.com/platforms/chenji",
+        "name": "希沃魔方智慧考阅（晨计阅卷） | AI 批改助手",
+        "description": "希沃魔方智慧考阅（晨计阅卷）使用指南：通过 teacher.chenji100.com 阅卷页面自动识别答卷切图、满分与步长，点击给分并确认提交。",
+        "inLanguage": "zh-CN",
+        "isPartOf": {
+          "@id": "https://aimarking.five-plus-one.com/#website"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "首页",
+            "item": "https://aimarking.five-plus-one.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "支持平台",
+            "item": "https://aimarking.five-plus-one.com/platforms/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "希沃魔方智慧考阅（晨计阅卷）",
+            "item": "https://aimarking.five-plus-one.com/platforms/chenji"
           }
         ]
       }
@@ -3175,8 +3281,8 @@
   },
   {
     "route": "/platforms/kuyuu",
-    "title": "酷鱼网适配 | AI 批改助手",
-    "description": "酷鱼网使用指南：答题卡识别、键盘给分与分数确认。查看平台入口、批改设置、操作要求与常见问题。",
+    "title": "酷鱼网阅卷指南 | AI 批改助手",
+    "description": "在酷鱼网评阅页选择键盘打分，核对题号、满分和答卷。先试改一份，再核对分数确认、提交和换卷。",
     "canonical": "https://aimarking.five-plus-one.com/platforms/kuyuu",
     "indexable": true,
     "schemas": [
@@ -3189,8 +3295,8 @@
         "@type": "WebPage",
         "@id": "https://aimarking.five-plus-one.com/platforms/kuyuu#page",
         "url": "https://aimarking.five-plus-one.com/platforms/kuyuu",
-        "name": "酷鱼网适配 | AI 批改助手",
-        "description": "酷鱼网使用指南：答题卡识别、键盘给分与分数确认。查看平台入口、批改设置、操作要求与常见问题。",
+        "name": "酷鱼网阅卷指南 | AI 批改助手",
+        "description": "在酷鱼网评阅页选择键盘打分，核对题号、满分和答卷。先试改一份，再核对分数确认、提交和换卷。",
         "inLanguage": "zh-CN",
         "isPartOf": {
           "@id": "https://aimarking.five-plus-one.com/#website"
@@ -4156,7 +4262,7 @@
   {
     "route": "/platforms/xiangshangxue",
     "title": "享尚学 | AI 批改助手",
-    "description": "享尚学阅卷使用指南：正常单评、双评及多个评分点，核对题目满分与评分标准，确认保存后继续下一份。",
+    "description": "享尚学阅卷使用指南：支持 xinluolk、lyyj 与 xmyjbatch 入口，覆盖正常单评、双评、多小题评分与同屏批量阅卷整批提交。",
     "canonical": "https://aimarking.five-plus-one.com/platforms/xiangshangxue",
     "indexable": true,
     "schemas": [
@@ -4170,7 +4276,7 @@
         "@id": "https://aimarking.five-plus-one.com/platforms/xiangshangxue#page",
         "url": "https://aimarking.five-plus-one.com/platforms/xiangshangxue",
         "name": "享尚学 | AI 批改助手",
-        "description": "享尚学阅卷使用指南：正常单评、双评及多个评分点，核对题目满分与评分标准，确认保存后继续下一份。",
+        "description": "享尚学阅卷使用指南：支持 xinluolk、lyyj 与 xmyjbatch 入口，覆盖正常单评、双评、多小题评分与同屏批量阅卷整批提交。",
         "inLanguage": "zh-CN",
         "isPartOf": {
           "@id": "https://aimarking.five-plus-one.com/#website"
@@ -4205,7 +4311,7 @@
   {
     "route": "/platforms/xiaoleyouyue",
     "title": "小乐优阅 | AI 批改助手",
-    "description": "小乐优阅阅卷使用指南：初评题块与多个评分项，核对各项满分和评分标准，确认保存后继续下一份。",
+    "description": "小乐优阅阅卷使用指南：支持初评单份键盘给分与批量阅卷整批提交，核对各项满分和评分标准，确认保存后继续。",
     "canonical": "https://aimarking.five-plus-one.com/platforms/xiaoleyouyue",
     "indexable": true,
     "schemas": [
@@ -4219,7 +4325,7 @@
         "@id": "https://aimarking.five-plus-one.com/platforms/xiaoleyouyue#page",
         "url": "https://aimarking.five-plus-one.com/platforms/xiaoleyouyue",
         "name": "小乐优阅 | AI 批改助手",
-        "description": "小乐优阅阅卷使用指南：初评题块与多个评分项，核对各项满分和评分标准，确认保存后继续下一份。",
+        "description": "小乐优阅阅卷使用指南：支持初评单份键盘给分与批量阅卷整批提交，核对各项满分和评分标准，确认保存后继续。",
         "inLanguage": "zh-CN",
         "isPartOf": {
           "@id": "https://aimarking.five-plus-one.com/#website"
@@ -5079,6 +5185,55 @@
             "position": 3,
             "name": "云阅卷",
             "item": "https://aimarking.five-plus-one.com/platforms/yunyuejuan"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "route": "/platforms/z20esu",
+    "title": "浙江省 Z20 联盟阅卷指南 | AI 批改助手",
+    "description": "在教师工作台进入正评试卷，核对题号、满分和打分板，试改后通过已评数量和试卷密号确认换卷。",
+    "canonical": "https://aimarking.five-plus-one.com/platforms/z20esu",
+    "indexable": true,
+    "schemas": [
+      "WebPage",
+      "BreadcrumbList"
+    ],
+    "schemaData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://aimarking.five-plus-one.com/platforms/z20esu#page",
+        "url": "https://aimarking.five-plus-one.com/platforms/z20esu",
+        "name": "浙江省 Z20 联盟阅卷指南 | AI 批改助手",
+        "description": "在教师工作台进入正评试卷，核对题号、满分和打分板，试改后通过已评数量和试卷密号确认换卷。",
+        "inLanguage": "zh-CN",
+        "isPartOf": {
+          "@id": "https://aimarking.five-plus-one.com/#website"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "首页",
+            "item": "https://aimarking.five-plus-one.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "支持平台",
+            "item": "https://aimarking.five-plus-one.com/platforms/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "浙江省 Z20 联盟",
+            "item": "https://aimarking.five-plus-one.com/platforms/z20esu"
           }
         ]
       }

@@ -86,9 +86,9 @@ keywords: AI批改助手,阅卷平台,平台入口,使用指南,键盘给分,分
 | [悦卷通](/platforms/yuejuantong) | www.yuejuantong.com | 键盘按题阅卷和分小题评分 |
 | [文通云](/platforms/wentongyun) | www.wtjy.com | 按队列或按班级的一键给分与保存核对 |
 | [优分优学](/platforms/youfen) | liankao.1000cb.com | 普通单评的键盘给分与保存核对 |
-| [小乐优阅](/platforms/xiaoleyouyue) | yy.eduer.co | 初评题块与多个评分项 |
+| [小乐优阅](/platforms/xiaoleyouyue) | yy.eduer.co / yy.2tt.net | 单评初评、多个评分项与批量阅卷整批提交 |
 | [爱探究](/platforms/aitanjiu) | hn.2tt.net | 单份阅卷、题组分项给分与整批提交 |
-| [享尚学](/platforms/xiangshangxue) | xinluolk.fjjxhl.com | 正常单评、双评与多个评分点 |
+| [享尚学](/platforms/xiangshangxue) | xinluolk / lyyj / xmyjbatch.fjjxhl.com | 正常单评、双评、多小题评分与批量阅卷 |
 | [云痕大数据](/platforms/yunhen) | ercdmark.eduyunhen.com | 单份正常阅卷、题组总分与保存核对 |
 | [会课阅卷](/platforms/willclass) | t.willclass.com | 待阅答卷的分小题给分与保存核对 |
 | [小步智堂](/platforms/xbzt) | cxbc.xbzt.cn | 任务阅卷、整题给分和同题续批 |
@@ -96,6 +96,7 @@ keywords: AI批改助手,阅卷平台,平台入口,使用指南,键盘给分,分
 | [达美嘉](/platforms/dameijia) | 步学集团阅卷入口 | 普通单题给分与同题续批 |
 | [Fuulea 阅卷](/platforms/fuulea) | ftbz.fuulea.com | 普通待阅答卷、按给分点填分与同题续批 |
 | [从一教育](/platforms/congyi) | yue.cyeeedu.com | 单份阅卷逐项给分与多人模式逐份提交 |
+| [希沃魔方智慧考阅（晨计阅卷）](/platforms/chenji) | teacher.chenji100.com | 答卷切图识别、点击给分与提交换卷 |
 
 找不到你的平台？请[联系作者](https://r-l.ink/contact)，提供平台名称和阅卷入口。开发者可参考[开发新适配器](/advanced/adapter-dev)。
 
