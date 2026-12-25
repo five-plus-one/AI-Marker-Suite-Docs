@@ -1355,8 +1355,8 @@
         "alternateName": "AI-Marker-Suite",
         "url": "https://aimarking.five-plus-one.com/",
         "description": "AI 批改助手的开源浏览器脚本支持 76 个阅卷平台，可识别手写作答、按评分标准给分、使用双评仲裁并导出评阅历史。",
-        "softwareVersion": "1.21.78.2",
-        "datePublished": "2026-12-23",
+        "softwareVersion": "1.21.79.5",
+        "datePublished": "2026-12-25",
         "downloadUrl": "https://auto-update.aimarking.five-plus-one.com/ota/ai_marker.user.js",
         "featureList": [
           "手写答案识别与按标准评分",
